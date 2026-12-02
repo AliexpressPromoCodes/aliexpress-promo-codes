@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "AliExpress Promo Codes December 2026"
-description: "Find AliExpress promo codes, coupons and discount vouchers for December 2026. Save up to $180 in the USA, €76 in Europe and C$90 in Canada. December 1–4."
+title: "AliExpress Promo Codes December 2026 - Coupons & Discount Codes"
+description: "AliExpress promo codes for December 2026: monthly coupons up to $70, USA discounts up to $58, Gift Season offers and country-specific codes."
 permalink: /
 ---
 
@@ -13,11 +13,138 @@ permalink: /
 
 # AliExpress Promo Codes December 2026 - Coupons & Discount Codes
 
-**Last updated:** December 1, 2026
+**Last updated:** December 2, 2026
 
-Find the latest **AliExpress promo codes for December 2026**, including Cyber Monday coupon codes, discount codes and vouchers for existing customers and first-order offers for new users. Browse the USA, Europe, Canada, UK, Australia and other eligible shipping destinations to find the right coupon code in your local currency.
+Find AliExpress promo codes, coupon codes and discount vouchers for December 2026, including monthly offers for existing customers, Gift Season / Christmas Sale coupons and first-order discounts for new users. Browse offers for the USA, Canada, Europe, UK, Australia and other eligible shipping destinations.
 
-Save up to **$180 off $999+ in the USA**, **€76 off €469+ in Europe**, **C$90 off C$560+ in Canada** or **$75 off $479+ with Global USD promo codes**. Each table lists the discount, minimum order and alternative coupon codes.
+**New December coupons:** Monthly promo codes are scheduled for December 3 to January 1, 2027, with up to **$70 off $699+ (Global)** and **$58 off $420+ (USA)**. Gift Season coupons are scheduled for December 7–14, with up to **$50 off $460+** in eligible Global markets.
+
+**Cyber Monday final hours:** The existing sale is expected to end on **December 3, 2026 at 2:59 AM EST**. Until then, see the [Cyber Monday country-specific coupons](#cyber-monday) for discounts up to $180 in the USA. New offers below are a preview, not yet active unless individually available at checkout.
+
+**Jump to December offers:** [Global monthly coupons](#december-monthly-global) | [USA monthly coupons](#december-monthly-usa) | [USA first-order codes](#usa-first-order-codes) | [Gift Season coupons](#gift-season-global) | [December sale calendar](#december-sale-calendar)
+
+**Find coupons by country:** [Europe](#europe-promo-codes) | [Canada](#canada-promo-codes) | [UK](#uk-promo-codes) | [Australia](#australia-promo-codes) | [Ukraine](#ukraine-promo-codes) | [Saudi Arabia](#saudi-arabia-promo-codes) | [Switzerland](#switzerland-promo-codes) | [Japan](#japan-promo-codes) | [Poland](#poland-promo-codes) | [Brazil](#brazil-promo-codes) | [Mexico](#mexico-promo-codes) | [Chile](#chile-promo-codes)
+
+[How to use promo codes](#how-to-use-aliexpress-promo-codes) | [Biggest December discounts](#biggest-december-discounts) | [December coupon FAQ](#aliexpress-promo-codes-faq) | [November 11.11 archive](november-2026/)
+
+Each coupon row contains two alternative codes. Try one per order, with your shipping country and currency selected. Offers are subject to eligibility, activation dates and availability.
+
+---
+
+<a name="december-sale-calendar"></a>
+
+## AliExpress December 2026 Sale Calendar
+
+| Promotion | Scheduled dates |
+| --- | --- |
+| Cyber Monday | Ends December 3 at 2:59 AM EST (expected) |
+| December monthly promo codes | December 3, 2026 to January 1, 2027 |
+| Gift Season / Christmas Sale | December 7–14, 2026 |
+
+The December promotional calendar also lists Snowfall Offers, Sunshine Savings, Los Reyes Magos, Brand Day and Payday. Additional coupon details will be added when available.
+
+![AliExpress December 2026 promotional calendar with Gift Season, monthly promotions and upcoming December sales](https://image.noelshack.com/fichiers/2026/49/3/1796231771-aliexpress-december-2026-promotional-calendar.jpg)
+
+---
+
+<a name="december-monthly"></a>
+
+## AliExpress December 2026 Monthly Promo Codes - Preview
+
+The following monthly coupons are scheduled to activate on December 3. Local-currency thresholds for additional countries will be added once available.
+
+<a name="december-monthly-global"></a>
+<a name="global-promo-codes"></a>
+
+### AliExpress Global Monthly Promo Codes December 2026 (USD)
+
+**Validity:** December 3, 2026 to January 1, 2027  
+**Region:** Eligible Global shipping destinations  
+**Currency:** USD  
+**Status:** Upcoming as of December 2
+
+| Discount & minimum order | Alternative promo codes |
+| --- | --- |
+| **$3 off orders 29+** | `IFPP41DP`<br>`IFPJMSKM` |
+| **$6 off orders 59+** | `IFPTROAJ`<br>`IFPVKVHJ` |
+| **$9 off orders 89+** | `IFPJG6GD`<br>`IFPHNQWE` |
+| **$16 off orders 149+** | `IFPRAHST`<br>`IFPFCA5G` |
+| **$23 off orders 199+** | `IFPRT7FH`<br>`IFPWZKCF` |
+| **$30 off orders 269+** | `IFPYMGSD`<br>`IFPPLVBF` |
+| **$40 off orders 369+** | `IFPXDVNO`<br>`IFPGDRIS` |
+| **$50 off orders 469+** | `IFPL8M1O`<br>`IFPDLSY1` |
+| **$60 off orders 599+** | `IFPCFV1Y`<br>`IFPVQPVN` |
+| **$70 off orders 699+** | `IFPWGM6G`<br>`IFPHLZ1Y` |
+
+**Shopping in another currency?** Select your shipping country and local currency, then open [Monthly coupons - Link 1](https://s.click.aliexpress.com/e/_EIDs14i) or [Link 2](https://s.click.aliexpress.com/e/_EuS1Mse) to check applicable discounts and minimum order values. Regional eligibility still applies.
+
+---
+
+<a name="december-monthly-usa"></a>
+<a name="usa-promo-codes"></a>
+
+### AliExpress USA Monthly Promo Codes December 2026 (USD)
+
+**Validity:** December 3, 2026 to January 1, 2027  
+**Region:** United States of America  
+**Currency:** USD  
+**Eligibility:** US shipping address required  
+**Status:** Upcoming as of December 2
+
+| Discount & minimum order | Alternative promo codes |
+| --- | --- |
+| **$2 off orders 15+** | `IFPHA9LG`<br>`IFPXXKDE` |
+| **$5 off orders 38+** | `IFP3CVAA`<br>`IFPFWC0K` |
+| **$10 off orders 70+** | `IFPFDXDK`<br>`IFPF28GC` |
+| **$14 off orders 100+** | `IFP4S5O0`<br>`IFPJI7P5` |
+| **$28 off orders 200+** | `IFPDEWEK`<br>`IFPPP9HA` |
+| **$40 off orders 300+** | `IFPR3ECK`<br>`IFP39QRL` |
+| **$58 off orders 420+** | `IFPUKIQR`<br>`IFP28OXE` |
+
+<a name="black-friday-usa-new-users"></a>
+<a name="cyber-monday-usa-new-users"></a>
+<a name="usa-first-order-codes"></a>
+
+#### USA New User Promo Codes - First Order
+
+**Valid until:** December 31, 2026, subject to availability.  
+**Eligibility:** First AliExpress order with a US shipping address.
+
+| Discount & minimum order | Alternative promo codes |
+| --- | --- |
+| **$3 off orders 10+** | `IFPNTMZD`<br>`IFP85ZLI` |
+| **$5 off orders 20+** | `IFPAH632`<br>`IFP4GYG3` |
+| **$12 off orders 80+** | `IFP6DHJU`<br>`IFP4CNWM` |
+
+These first-order offers are separate from the upcoming monthly regular coupons.
+
+---
+
+<a name="gift-season-global"></a>
+<a name="gift-season"></a>
+
+## AliExpress Gift Season / Christmas Sale Promo Codes December 2026
+
+**Sale dates:** December 7–14, 2026  
+**Region:** Eligible Global shipping destinations  
+**Currency:** USD  
+**Status:** Upcoming as of December 2
+
+| Discount & minimum order | Alternative promo codes |
+| --- | --- |
+| **$2 off orders 18+** | `IFPFIF41`<br>`IFPFW1UC` |
+| **$4 off orders 39+** | `IFP2HMBU`<br>`IFPCCS6C` |
+| **$9 off orders 80+** | `IFPBGRTP`<br>`IFPIWT1S` |
+| **$14 off orders 130+** | `IFPF88LU`<br>`IFP9LOVB` |
+| **$28 off orders 225+** | `IFPTVV26`<br>`IFPMPSL2` |
+| **$36 off orders 320+** | `IFPNU8SS`<br>`IFP3QMDO` |
+| **$50 off orders 460+** | `IFPPJP9Z`<br>`IFPARUNC` |
+
+**Shopping in another currency?** Open [Gift Season coupons - Link 1](https://s.click.aliexpress.com/e/_Evoxlzy) or [Link 2](https://s.click.aliexpress.com/e/_EG0LJKQ) with your shipping destination and local currency selected.
+
+**More regional December coupons:** Monthly and Gift Season coupon amounts for Canada, Europe, UK, Australia, Ukraine, Saudi Arabia, Switzerland, Japan, Poland, Brazil, Mexico and Chile are pending. Check the links above for local amounts and use the country tables below for the remaining Cyber Monday offers.
+
+*Disclosure: This page contains affiliate links. A commission may be earned from qualifying purchases.*
 
 ---
 
@@ -26,15 +153,15 @@ Save up to **$180 off $999+ in the USA**, **€76 off €469+ in Europe**, **C$9
 <a name="cyber-monday"></a>
 <a name="current-sale"></a>
 
-## AliExpress Cyber Monday Coupon Codes - December 2026 Sale
+## AliExpress Cyber Monday Coupon Codes - Final Hours
 
-**Sale dates:** December 1 to December 4, 2026.
+**Sale dates:** December 1–3, 2026 (expected cutoff: December 3, 2:59 AM EST).
 
-The December Cyber Monday sale includes regular AliExpress discount codes and separate first-order coupons for eligible new customers. Offers are subject to shipping-country eligibility, qualifying order value and coupon availability.
+The following country tables cover the expiring Cyber Monday sale, not the new monthly or Gift Season offers. Individual coupons may expire earlier or run out. Check the final discount at checkout.
 
 Each offer has **two alternative codes**. Try **one at a time** at checkout. Select your shipping country and currency before choosing a discount.
 
-**Jump to AliExpress coupon codes by country:**
+**Jump to Cyber Monday coupons by country:**
 
 [Global Promo Codes](#cyber-monday-global) | [Global New Users](#cyber-monday-global-new-users) | [USA Promo Codes](#cyber-monday-usa) | [USA New Users](#cyber-monday-usa-new-users)  
 [Europe Coupon Codes](#cyber-monday-europe) | [Ukraine](#cyber-monday-ukraine) | [Canada Promo Codes](#cyber-monday-canada) | [UK Discount Codes](#cyber-monday-uk)  
@@ -43,7 +170,7 @@ Each offer has **two alternative codes**. Try **one at a time** at checkout. Sel
 
 [How to use the codes](#how-to-use-aliexpress-promo-codes) | [December Coupon FAQ](#cyber-monday-faq) | [Biggest discounts by country](#biggest-december-discounts) | [11.11 Archive](november-2026/)
 
-![AliExpress December 2026 promo codes and Cyber Monday coupons by country, December 1–4](https://image.noelshack.com/fichiers/2026/49/2/1796141687-aliexpress-promo-codes-december-01-2026-update-cyber-monday.png)
+![AliExpress Cyber Monday coupon poster published December 1, 2026 (see revised cutoff above)](https://image.noelshack.com/fichiers/2026/49/2/1796141687-aliexpress-promo-codes-december-01-2026-update-cyber-monday.png)
 
 ---
 
@@ -53,11 +180,10 @@ Each offer has **two alternative codes**. Try **one at a time** at checkout. Sel
 
 <a name="aliexpress-global-black-friday-codes-2026"></a>
 <a name="cyber-monday-global"></a>
-<a name="global-promo-codes"></a>
 
-### AliExpress Global Promo Codes December 2026 (USD)
+### AliExpress Global Promo Codes December 2026 (USD) - Cyber Monday
 
-**Sale dates:** December 1 to December 4, 2026  
+**Sale dates:** December 1–3, 2026 (expected cutoff: December 3, 2:59 AM EST)  
 **Region:** Global - United Arab Emirates, Kuwait, Qatar, Bahrain, Oman, Peru, Colombia, Costa Rica, Argentina, El Salvador, Bolivia, Puerto Rico, Martinique, Malaysia, New Zealand, Sri Lanka, Vietnam, Hong Kong, Philippines, Ghana, Kenya  
 **Currency:** USD
 
@@ -91,29 +217,15 @@ Each offer has **two alternative codes**. Try **one at a time** at checkout. Sel
 
 <a name="aliexpress-usa-black-friday-promo-codes"></a>
 <a name="cyber-monday-usa"></a>
-<a name="usa-promo-codes"></a>
 
-### AliExpress USA Promo Codes December 2026 (USD)
+### AliExpress USA Promo Codes December 2026 (USD) - Cyber Monday
 
-**Sale dates:** December 1 to December 4, 2026  
+**Sale dates:** December 1–3, 2026 (expected cutoff: December 3, 2:59 AM EST)  
 **Region:** United States of America  
 **Currency:** USD  
 **Eligibility:** A US shipping address is required.
 
-<a name="black-friday-usa-new-users"></a>
-<a name="cyber-monday-usa-new-users"></a>
-<a name="usa-first-order-codes"></a>
-
-#### USA New User Promo Codes - First Order
-
-**Valid until:** December 31, 2026, subject to availability.  
-**Eligibility:** First AliExpress order with a US shipping address.
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **$3 off orders 10+** | `IFPNTMZD`<br>`IFP85ZLI` |
-| **$5 off orders 20+** | `IFPAH632`<br>`IFP4GYG3` |
-| **$12 off orders 80+** | `IFP6DHJU`<br>`IFP4CNWM` |
+See also [USA monthly coupons](#december-monthly-usa) and [USA first-order codes](#usa-first-order-codes), which are listed separately above.
 
 #### USA Regular Promo Codes
 
@@ -149,9 +261,9 @@ Each offer has **two alternative codes**. Try **one at a time** at checkout. Sel
 <a name="cyber-monday-europe"></a>
 <a name="europe-promo-codes"></a>
 
-### AliExpress Europe Coupon Codes December 2026 (EUR)
+### AliExpress Europe Coupon Codes December 2026 (EUR) - Cyber Monday
 
-**Sale dates:** December 1 to December 4, 2026
+**Sale dates:** December 1–3, 2026 (expected cutoff: December 3, 2:59 AM EST)
 **Region:** Europe - France, Germany, Ukraine, Spain, Netherlands, Lithuania, Belgium, Italy, Ireland, Greece, Norway, Bulgaria, Slovenia, Finland, Latvia, Croatia, Romania, Portugal, Hungary, Austria, Denmark, Estonia, Sweden, Bosnia and Herzegovina, Cyprus, Czechia, Albania, Luxembourg, Slovakia, Malta, Iceland  
 **Currency:** EUR
 
@@ -185,9 +297,9 @@ Each offer has **two alternative codes**. Try **one at a time** at checkout. Sel
 <a name="cyber-monday-ukraine"></a>
 <a name="ukraine-promo-codes"></a>
 
-### AliExpress Ukraine Promo Codes December 2026 (UAH)
+### AliExpress Ukraine Promo Codes December 2026 (UAH) - Cyber Monday
 
-**Sale dates:** December 1 to December 4, 2026 
+**Sale dates:** December 1–3, 2026 (expected cutoff: December 3, 2:59 AM EST) 
 **Region:** Ukraine  
 **Currency:** UAH
 
@@ -223,9 +335,9 @@ Each offer has **two alternative codes**. Try **one at a time** at checkout. Sel
 <a name="cyber-monday-canada"></a>
 <a name="canada-promo-codes"></a>
 
-### AliExpress Canada Promo Codes December 2026 (CAD)
+### AliExpress Canada Promo Codes December 2026 (CAD) - Cyber Monday
 
-**Sale dates:** December 1 to December 4, 2026
+**Sale dates:** December 1–3, 2026 (expected cutoff: December 3, 2:59 AM EST)
 **Region:** Canada  
 **Currency:** CAD
 
@@ -259,9 +371,9 @@ Each offer has **two alternative codes**. Try **one at a time** at checkout. Sel
 <a name="cyber-monday-uk"></a>
 <a name="uk-promo-codes"></a>
 
-### AliExpress UK Discount Codes & Vouchers December 2026 (GBP)
+### AliExpress UK Discount Codes & Vouchers December 2026 (GBP) - Cyber Monday
 
-**Sale dates:** December 1 to December 4, 2026
+**Sale dates:** December 1–3, 2026 (expected cutoff: December 3, 2:59 AM EST)
 **Region:** United Kingdom  
 **Currency:** GBP
 
@@ -295,9 +407,9 @@ Each offer has **two alternative codes**. Try **one at a time** at checkout. Sel
 <a name="cyber-monday-australia"></a>
 <a name="australia-promo-codes"></a>
 
-### AliExpress Australia Promo Codes December 2026 (AUD)
+### AliExpress Australia Promo Codes December 2026 (AUD) - Cyber Monday
 
-**Sale dates:** December 1 to December 4, 2026
+**Sale dates:** December 1–3, 2026 (expected cutoff: December 3, 2:59 AM EST)
 **Region:** Australia  
 **Currency:** AUD
 
@@ -331,9 +443,9 @@ Each offer has **two alternative codes**. Try **one at a time** at checkout. Sel
 <a name="cyber-monday-saudi-arabia"></a>
 <a name="saudi-arabia-promo-codes"></a>
 
-### AliExpress Saudi Arabia Coupon Codes December 2026 (SAR)
+### AliExpress Saudi Arabia Coupon Codes December 2026 (SAR) - Cyber Monday
 
-**Sale dates:** December 1 to December 4, 2026
+**Sale dates:** December 1–3, 2026 (expected cutoff: December 3, 2:59 AM EST)
 **Region:** Saudi Arabia  
 **Currency:** SAR
 
@@ -367,9 +479,9 @@ Each offer has **two alternative codes**. Try **one at a time** at checkout. Sel
 <a name="cyber-monday-switzerland"></a>
 <a name="switzerland-promo-codes"></a>
 
-### AliExpress Switzerland Discount Codes December 2026 (CHF)
+### AliExpress Switzerland Discount Codes December 2026 (CHF) - Cyber Monday
 
-**Sale dates:** December 1 to December 4, 2026
+**Sale dates:** December 1–3, 2026 (expected cutoff: December 3, 2:59 AM EST)
 **Region:** Switzerland  
 **Currency:** CHF
 
@@ -403,9 +515,9 @@ Each offer has **two alternative codes**. Try **one at a time** at checkout. Sel
 <a name="cyber-monday-japan"></a>
 <a name="japan-promo-codes"></a>
 
-### AliExpress Japan Coupon Codes December 2026 (JPY)
+### AliExpress Japan Coupon Codes December 2026 (JPY) - Cyber Monday
 
-**Sale dates:** December 1 to December 4, 2026
+**Sale dates:** December 1–3, 2026 (expected cutoff: December 3, 2:59 AM EST)
 **Region:** Japan  
 **Currency:** JPY
 
@@ -439,9 +551,9 @@ Each offer has **two alternative codes**. Try **one at a time** at checkout. Sel
 <a name="cyber-monday-poland"></a>
 <a name="poland-promo-codes"></a>
 
-### AliExpress Poland Promo Codes December 2026 (PLN)
+### AliExpress Poland Promo Codes December 2026 (PLN) - Cyber Monday
 
-**Sale dates:** December 1 to December 4, 2026
+**Sale dates:** December 1–3, 2026 (expected cutoff: December 3, 2:59 AM EST)
 **Region:** Poland  
 **Currency:** PLN
 
@@ -475,9 +587,9 @@ Each offer has **two alternative codes**. Try **one at a time** at checkout. Sel
 <a name="cyber-monday-brazil"></a>
 <a name="brazil-promo-codes"></a>
 
-### AliExpress Brazil Coupon Codes December 2026 (BRL)
+### AliExpress Brazil Coupon Codes December 2026 (BRL) - Cyber Monday
 
-**Sale dates:** December 1 to December 4, 2026 
+**Sale dates:** December 1–3, 2026 (expected cutoff: December 3, 2:59 AM EST) 
 **Region:** Brazil  
 **Currency:** BRL
 
@@ -511,9 +623,9 @@ Each offer has **two alternative codes**. Try **one at a time** at checkout. Sel
 <a name="cyber-monday-mexico"></a>
 <a name="mexico-promo-codes"></a>
 
-### AliExpress Mexico Discount Codes December 2026 (MXN)
+### AliExpress Mexico Discount Codes December 2026 (MXN) - Cyber Monday
 
-**Sale dates:** December 1 to December 4, 2026
+**Sale dates:** December 1–3, 2026 (expected cutoff: December 3, 2:59 AM EST)
 **Region:** Mexico  
 **Currency:** MXN
 
@@ -547,9 +659,9 @@ Each offer has **two alternative codes**. Try **one at a time** at checkout. Sel
 <a name="cyber-monday-chile"></a>
 <a name="chile-promo-codes"></a>
 
-### AliExpress Chile Promo Codes December 2026 (CLP)
+### AliExpress Chile Promo Codes December 2026 (CLP) - Cyber Monday
 
-**Sale dates:** December 1 to December 4, 2026
+**Sale dates:** December 1–3, 2026 (expected cutoff: December 3, 2:59 AM EST)
 **Region:** Chile  
 **Currency:** CLP
 
@@ -590,7 +702,17 @@ Each offer has **two alternative codes**. Try **one at a time** at checkout. Sel
 
 ### When does the AliExpress Cyber Monday sale end in December 2026?
 
-The offers in this guide run from **December 1 to December 4, 2026**. Coupon quantities and individual eligibility may vary, so check the exact expiration time and discount at checkout.
+Cyber Monday is expected to end on **December 3, 2026 at 2:59 AM EST**. Individual codes may expire earlier or run out. The December monthly coupons are scheduled from December 3 to January 1, 2027, followed by Gift Season on December 7–14.
+
+<a name="when-is-the-aliexpress-gift-season-sale"></a>
+
+### When is the AliExpress Christmas / Gift Season Sale in December 2026?
+
+Gift Season is scheduled for **December 7–14, 2026**. The [Global Gift Season discount codes](#gift-season-global) offer seven discount tiers in USD, from $2 off $18+ to $50 off $460+. See the [December promotional calendar](#december-sale-calendar) for upcoming events.
+
+### When do AliExpress December monthly promo codes start and expire?
+
+The [December monthly promo codes](#december-monthly) are scheduled from **December 3, 2026 to January 1, 2027**. These dates are separate from the USA first-order offers, which are listed through December 31. Check each coupon's availability at checkout.
 
 <a name="biggest-black-friday-discounts"></a>
 <a name="what-is-the-biggest-aliexpress-black-friday-discount-by-country"></a>
@@ -599,9 +721,9 @@ The offers in this guide run from **December 1 to December 4, 2026**. Coupon qua
 
 ### What are the biggest AliExpress discount codes for December 2026?
 
-Compare the highest regular coupon discounts by shipping country and currency. Select your country to see all available discount tiers, alternative codes and first-order offers.
+The next December offers include **$70 off $699+** for [Global monthly coupons](#december-monthly-global), **$58 off $420+** for [USA monthly coupons](#december-monthly-usa) and **$50 off $460+** for [Gift Season](#gift-season-global). The table below shows the maximum regular **Cyber Monday discounts**, which are expected to expire December 3. New local-currency amounts will be added as they become available.
 
-| Country or region | Maximum regular discount | Minimum order |
+| Country or region | Maximum Cyber Monday discount | Minimum order |
 | --- | ---: | ---: |
 | [Global (USD)](#cyber-monday-global) | US$75 | US$479+ |
 | [USA](#cyber-monday-usa) | US$180 | US$999+ |
@@ -624,37 +746,37 @@ All discounts are subject to eligibility and coupon availability.
 
 ### What are the AliExpress promo codes for the USA in December 2026?
 
-The [AliExpress USA promo codes](#cyber-monday-usa) range from **$3 off $15+** to **$180 off $999+**. The 19 regular offers require a United States shipping address. Eligible new customers can also try the [USA first-order coupons](#cyber-monday-usa-new-users) for $3 off $10+, $5 off $20+ or $12 off $80+ through December 31, subject to availability.
+The [USA December monthly promo codes](#december-monthly-usa) range from **$2 off $15+** to **$58 off $420+**, scheduled for December 3 to January 1, 2027. The [USA Cyber Monday offers](#cyber-monday-usa) reach $180 off $999+ until their expected cutoff. Eligible new customers can try the [USA first-order coupons](#usa-first-order-codes) for $3 off $10+, $5 off $20+ or $12 off $80+ through December 31, subject to availability.
 
 ### What are the AliExpress Global promo codes for December 2026?
 
-The [Global AliExpress discount codes](#cyber-monday-global) range from **$3 off $18+** to **$75 off $479+** in USD for eligible shipping destinations. New users can get $6 off $18+ on a qualifying first order using the same pair as the regular $3 discount.
+The [Global December monthly codes](#december-monthly-global) range from **$3 off $29+** to **$70 off $699+**. The [Gift Season coupon codes](#gift-season-global) range from $2 off $18+ to $50 off $460+. The earlier [Cyber Monday Global codes](#cyber-monday-global) reach $75 off $479+ before their expected cutoff.
 
 <a name="where-can-i-find-an-aliexpress-coupon-for-europe"></a>
 
 ### Where can I find AliExpress coupon codes for Europe?
 
-The [AliExpress Europe coupon codes](#cyber-monday-europe) range from **€2 off €17+** to **€76 off €469+**. Eligible first orders can receive €5 off €17+. Check the EUR table and shipping-country list for the applicable offers in France, Germany, Spain, Italy and other listed markets.
+The [AliExpress Europe coupon codes](#europe-promo-codes) for Cyber Monday range from **€2 off €17+** to **€76 off €469+**, with €5 off €17+ for eligible first orders. Updated December monthly and Gift Season EUR thresholds for France, Germany, Spain, Italy and other eligible European markets are pending. Use the [Global monthly coupon links](#december-monthly-global) to check local offers.
 
 <a name="what-is-the-best-aliexpress-promo-code-for-canada-in-2026"></a>
 
 ### What is the best AliExpress promo code for Canada in December 2026?
 
-The best [AliExpress Canada promo code](#cyber-monday-canada) depends on your eligible order subtotal. Canadian coupon codes range from **C$4 off C$27+** to **C$90 off C$560+** in CAD. Eligible first-time buyers can get C$9 off C$27+.
+The best [AliExpress Canada promo code](#canada-promo-codes) depends on your eligible order subtotal. The expiring Cyber Monday offers range from C$4 off C$27+ to C$90 off C$560+, with C$9 off C$27+ for eligible first orders. New December monthly and Gift Season CAD thresholds will be added when available.
 
 ### Where can I find AliExpress UK discount codes and vouchers?
 
-The [AliExpress UK voucher codes](#cyber-monday-uk) range from **£2 off £14+** to **£65 off £390+**, with a separate £5 off £14+ first-order offer for eligible new customers in the United Kingdom.
+The [AliExpress UK discount codes](#uk-promo-codes) for Cyber Monday range from £2 off £14+ to £65 off £390+, with £5 off £14+ for eligible new customers. December monthly and Gift Season GBP amounts are pending.
 
 ### Are there AliExpress promo codes for Australia and other countries?
 
-Yes. Find [Australia coupon codes](#cyber-monday-australia) worth up to AU$110 off AU$610+, along with country-specific discounts for [Ukraine](#cyber-monday-ukraine), [Saudi Arabia](#cyber-monday-saudi-arabia), [Switzerland](#cyber-monday-switzerland), [Japan](#cyber-monday-japan), [Poland](#cyber-monday-poland), [Brazil](#cyber-monday-brazil), [Mexico](#cyber-monday-mexico) and [Chile](#cyber-monday-chile). Each regional table includes the applicable currency, minimum spend and codes.
+Yes. For the expiring Cyber Monday sale, find [Australia coupon codes](#cyber-monday-australia) worth up to AU$110 off AU$610+, along with country-specific discounts for [Ukraine](#cyber-monday-ukraine), [Saudi Arabia](#cyber-monday-saudi-arabia), [Switzerland](#cyber-monday-switzerland), [Japan](#cyber-monday-japan), [Poland](#cyber-monday-poland), [Brazil](#cyber-monday-brazil), [Mexico](#cyber-monday-mexico) and [Chile](#cyber-monday-chile). Each regional table includes the applicable currency, minimum spend and codes. New monthly and Gift Season local-currency thresholds are pending.
 
 <a name="do-i-need-separate-aliexpress-cyber-monday-coupon-codes"></a>
 
-### Can existing customers use AliExpress Cyber Monday coupon codes?
+### Are there AliExpress promo codes for existing customers in December 2026?
 
-Yes. The regular coupon tables are intended for qualifying existing customers and other eligible buyers. Separate first-order offers are marked in each region. The December 1–4 sale dates apply to the regular offers listed here.
+Yes. The regular [December monthly coupons](#december-monthly) and [Gift Season codes](#gift-season-global) are intended for eligible existing customers and other qualifying buyers. First-order offers are listed separately. Check the activation dates before applying a code.
 
 <a name="how-do-i-use-aliexpress-black-friday-promo-codes"></a>
 <a name="how-do-i-use-aliexpress-coupon-codes-at-checkout"></a>
@@ -684,7 +806,7 @@ The Global code pairs may apply to eligible orders in supported local currencies
 
 ### Are there AliExpress first-order promo codes for new users in December 2026?
 
-Yes. Each regional table includes a separate first-order offer for eligible new users. The [USA first-order coupon codes](#cyber-monday-usa-new-users) are listed through **December 31, 2026**, subject to availability.
+Yes. The [USA first-order coupon codes](#usa-first-order-codes) are listed through **December 31, 2026**, subject to availability. Other regional first-order offers shown in the Cyber Monday tables are tied to that sale; updated offers will be added when available.
 
 ### Are AliExpress coupons, discount codes and vouchers the same thing?
 
@@ -698,7 +820,7 @@ Bookmark this page for AliExpress coupon updates and check the last-updated date
 
 <a name="aliexpress-1111-promo-codes"></a>
 
-![AliExpress USA and Global Cyber Monday promo codes for December 2026, December 1–4](https://image.noelshack.com/fichiers/2026/49/2/1796142530-usa-global-aliexpress-promo-codes-december-01-2026-update-cyber-monday.jpg)
+![AliExpress USA and Global Cyber Monday coupon poster published December 1, 2026 (see revised cutoff above)](https://image.noelshack.com/fichiers/2026/49/2/1796142530-usa-global-aliexpress-promo-codes-december-01-2026-update-cyber-monday.jpg)
 
 ## November 2026 Double Eleven Archive
 
