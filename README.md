@@ -13,7 +13,7 @@ permalink: /
 
 # AliExpress Promo Codes December 2026 - Coupons & Discount Codes
 
-**Last updated:** December 2, 2026
+**Last updated:** December 3, 2026
 
 Find AliExpress promo codes, coupon codes and discount vouchers for December 2026, including monthly offers for existing customers, Gift Season / Christmas Sale coupons and first-order discounts for new users. Browse offers for the USA, Canada, Europe, UK, Australia and other eligible shipping destinations.
 
@@ -125,10 +125,10 @@ These first-order offers are separate from the upcoming monthly regular coupons.
 
 ## AliExpress Gift Season / Christmas Sale Promo Codes December 2026
 
-**Sale dates:** December 7–14, 2026  
+**Sale dates:** December 7-14, 2026  
 **Region:** Eligible Global shipping destinations  
 **Currency:** USD  
-**Status:** Upcoming as of December 2
+**Status:** Upcoming as of December 3
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
