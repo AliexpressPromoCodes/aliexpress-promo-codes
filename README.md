@@ -27,7 +27,7 @@ Find the latest **AliExpress promo codes for December 2026**, including monthly 
 
 Each row lists two alternative codes for the same discount. Use one per order. Offers are subject to shipping-country eligibility, qualifying subtotal and availability.
 
-*Affiliate disclosure: This independent coupon guide contains affiliate links. We may earn a commission from qualifying purchases.*
+*Affiliate disclosure: This independent coupon guide contains affiliate content. We may earn a commission from qualifying purchases.*
 
 <a id="december-monthly" name="december-monthly"></a>
 <a id="current-sale" name="current-sale"></a>
