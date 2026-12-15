@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "AliExpress Promo Codes December 2026 - Gift Season Sale and Monthly Coupons"
-description: "AliExpress December 2026 promo codes for 22 regions: Gift Season discounts up to $50, monthly coupons up to $70, and USA first-order offers."
+title: "AliExpress Promo Codes December 2026 - Monthly Coupons and Discount Codes"
+description: "AliExpress December 2026 promo codes for 22 regions: up to $70 off globally, $58 off in the USA, €66 off in Europe, and USA first-order coupons. Updated December 14."
 permalink: /
 ---
 
@@ -10,20 +10,21 @@ permalink: /
 <a id="aliexpress-black-friday-promo-codes---november-2026" name="aliexpress-black-friday-promo-codes---november-2026"></a>
 <a id="aliexpress-promo-codes-december-2026" name="aliexpress-promo-codes-december-2026"></a>
 <a id="aliexpress-promo-codes" name="aliexpress-promo-codes"></a>
+<a id="aliexpress-promo-codes-december-2026---gift-season-sale-and-monthly-coupons" name="aliexpress-promo-codes-december-2026---gift-season-sale-and-monthly-coupons"></a>
 
-# AliExpress Promo Codes December 2026 - Gift Season Sale and Monthly Coupons
+# AliExpress Promo Codes December 2026 - Monthly Coupons and Discount Codes
 
-**Last updated:** <time datetime="2026-12-06">December 6, 2026</time>
+**Last updated:** <time datetime="2026-12-14">December 14, 2026</time>
 
-Find the latest **AliExpress promo codes for December 2026** across 22 countries and regions. Save up to **$50 off $460+ during the Gift Season Sale (December 7-14)**, or up to **$70 off $699+ globally, $58 off $420+ in the USA and €66 off €663+ in Europe** with December monthly coupons (December 3 to January 1, 2027).
+Find the latest **AliExpress promo codes for December 2026** across 22 countries and regions. Save up to **$70 off $699+ globally, $58 off $420+ in the USA and €66 off €663+ in Europe** with December monthly coupons. Eligible new USA customers can also save up to **$12 off $80+** on their first order.
+
+**Current coupon dates:** December 14, 2026 to December 31, 2026.
 
 **Jump to:** [Global](#aliexpress-global-promo-codes) · [USA](#aliexpress-usa-promo-codes) · [Europe](#aliexpress-europe-promo-codes) · [Canada](#aliexpress-canada-promo-codes) · [Saudi Arabia](#aliexpress-saudi-arabia-promo-codes) · [Ukraine](#aliexpress-ukraine-promo-codes) · [Poland](#aliexpress-poland-promo-codes) · [UK](#aliexpress-uk-promo-codes) · [Australia](#aliexpress-australia-promo-codes) · [Switzerland](#aliexpress-switzerland-promo-codes) · [UAE](#aliexpress-uae-promo-codes) · [Brazil](#aliexpress-brazil-promo-codes) · [Oman](#aliexpress-oman-promo-codes) · [Kuwait](#aliexpress-kuwait-promo-codes) · [Mexico](#aliexpress-mexico-promo-codes) · [Qatar](#aliexpress-qatar-promo-codes) · [Bahrain](#aliexpress-bahrain-promo-codes) · [Chile](#aliexpress-chile-promo-codes) · [Hungary](#aliexpress-hungary-promo-codes) · [Czech Republic](#aliexpress-czech-republic-promo-codes) · [Japan](#aliexpress-japan-promo-codes) · [Sweden](#aliexpress-sweden-promo-codes)
 
 [USA first-order codes](#usa-first-order-promo-codes) · [Sale calendar](#aliexpress-december-2026-sale-calendar) · [Biggest discounts](#biggest-aliexpress-discounts-december-2026) · [How to use codes](#how-to-use-aliexpress-promo-codes) · [FAQ](#aliexpress-promo-codes-faq)
 
-![AliExpress Gift Season December 2026 promo codes and Christmas sale discounts for Global and regional shoppers](https://image.noelshack.com/fichiers/2026/49/7/1796544765-aliexpress-gift-season-promo-codes.jpg)
-
-**Gift Season status:** Upcoming as of December 6, 2026. Codes are scheduled to activate December 7.
+![AliExpress December 2026 monthly promo codes for Global, Europe and USA, including USA first-order coupons, valid December 14 to December 31, 2026](https://image.noelshack.com/fichiers/2026/51/1/1797263004-aliexpress-promo-codes-global-europe-usa-december-2026-1920.png)
 
 Each row lists two alternative promo codes for the same discount. Use one per order. Offers depend on shipping-country eligibility, qualifying subtotal and availability.
 
@@ -49,30 +50,13 @@ Each row lists two alternative promo codes for the same discount. Use one per or
 **Eligible markets:** United Arab Emirates, Kuwait, Qatar, Bahrain, Oman, Peru, Colombia, Costa Rica, Argentina, El Salvador, Bolivia, Puerto Rico, Martinique, Malaysia, New Zealand, Sri Lanka, Vietnam, Hong Kong, Philippines, Ghana, Kenya.
 
 <a id="gift-season-global" name="gift-season-global"></a>
+<a id="global-gift-season-promo-codes" name="global-gift-season-promo-codes"></a>
 <a id="gift-season" name="gift-season"></a>
-
-### Global Gift Season Promo Codes
-
-**Campaign dates:** December 7-14, 2026  
-**Status:** Upcoming as of December 6, 2026
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **$2 off orders $18+** | `IFPFIF41`<br>`IFPFW1UC` |
-| **$4 off orders $39+** | `IFP2HMBU`<br>`IFPCCS6C` |
-| **$9 off orders $80+** | `IFPBGRTP`<br>`IFPIWT1S` |
-| **$14 off orders $130+** | `IFPF88LU`<br>`IFP9LOVB` |
-| **$28 off orders $225+** | `IFPTVV26`<br>`IFPMPSL2` |
-| **$36 off orders $320+** | `IFPNU8SS`<br>`IFP3QMDO` |
-| **$50 off orders $460+** | `IFPPJP9Z`<br>`IFPARUNC` |
-
-**Gift Season coupon pages:** <a href="https://s.click.aliexpress.com/e/_Evoxlzy" rel="sponsored">Link 1</a> · <a href="https://s.click.aliexpress.com/e/_EG0LJKQ" rel="sponsored">Link 2</a>. Select your shipping country and currency.
-
 <a id="december-monthly-global" name="december-monthly-global"></a>
 
 ### Global December Monthly Promo Codes
 
-**Campaign dates:** December 3, 2026 to January 1, 2027
+**Coupon dates:** December 14, 2026 to December 31, 2026
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -91,8 +75,6 @@ Each row lists two alternative promo codes for the same discount. Use one per or
 
 ---
 
-![AliExpress USA Gift Season December 7-14 2026 promo codes and discount offers](https://image.noelshack.com/fichiers/2026/49/7/1796546838-aliexpress-usa-gift-season-promo-codes.jpg)
-
 <a id="usa-promo-codes" name="usa-promo-codes"></a>
 <a id="black-friday-usa" name="black-friday-usa"></a>
 <a id="aliexpress-usa-black-friday-promo-codes" name="aliexpress-usa-black-friday-promo-codes"></a>
@@ -104,27 +86,12 @@ Each row lists two alternative promo codes for the same discount. Use one per or
 **Currency:** USD
 
 <a id="gift-season-usa" name="gift-season-usa"></a>
-
-### USA Gift Season Promo Codes
-
-**Campaign dates:** December 7-14, 2026  
-**Status:** Upcoming as of December 6, 2026
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **$2 off orders $18+** | `IFPFIF41`<br>`IFPFW1UC` |
-| **$4 off orders $39+** | `IFP2HMBU`<br>`IFPCCS6C` |
-| **$9 off orders $80+** | `IFPBGRTP`<br>`IFPIWT1S` |
-| **$14 off orders $130+** | `IFPF88LU`<br>`IFP9LOVB` |
-| **$28 off orders $225+** | `IFPTVV26`<br>`IFPMPSL2` |
-| **$36 off orders $320+** | `IFPNU8SS`<br>`IFP3QMDO` |
-| **$50 off orders $460+** | `IFPPJP9Z`<br>`IFPARUNC` |
-
+<a id="usa-gift-season-promo-codes" name="usa-gift-season-promo-codes"></a>
 <a id="december-monthly-usa" name="december-monthly-usa"></a>
 
 ### USA December Monthly Promo Codes
 
-**Campaign dates:** December 3, 2026 to January 1, 2027
+**Coupon dates:** December 14, 2026 to December 31, 2026
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -145,7 +112,7 @@ US shoppers can also compare [eligible Global monthly offers](#global-december-m
 
 ### USA First Order Promo Codes
 
-**Valid until:** December 31, 2026  
+**Coupon dates:** December 14, 2026 to December 31, 2026  
 **Eligibility:** First AliExpress order with a US shipping address.  
 **Currency:** USD
 
@@ -169,27 +136,12 @@ US shoppers can also compare [eligible Global monthly offers](#global-december-m
 **Eligible European countries:** France, Germany, Ukraine, Spain, Netherlands, Lithuania, Belgium, Italy, Ireland, Greece, Norway, Bulgaria, Slovenia, Finland, Latvia, Croatia, Romania, Portugal, Hungary, Austria, Denmark, Estonia, Sweden, Bosnia and Herzegovina, Cyprus, Czechia, Albania, Luxembourg, Slovakia, Malta, Iceland.
 
 <a id="gift-season-europe" name="gift-season-europe"></a>
-
-### Europe Gift Season Promo Codes
-
-**Campaign dates:** December 7-14, 2026  
-**Status:** Upcoming as of December 6, 2026
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **€2 off orders €18+** | `IFPFIF41`<br>`IFPFW1UC` |
-| **€4 off orders €39+** | `IFP2HMBU`<br>`IFPCCS6C` |
-| **€9 off orders €80+** | `IFPBGRTP`<br>`IFPIWT1S` |
-| **€14 off orders €130+** | `IFPF88LU`<br>`IFP9LOVB` |
-| **€28 off orders €225+** | `IFPTVV26`<br>`IFPMPSL2` |
-| **€36 off orders €320+** | `IFPNU8SS`<br>`IFP3QMDO` |
-| **€50 off orders €460+** | `IFPPJP9Z`<br>`IFPARUNC` |
-
+<a id="europe-gift-season-promo-codes" name="europe-gift-season-promo-codes"></a>
 <a id="december-monthly-europe" name="december-monthly-europe"></a>
 
 ### Europe December Monthly Promo Codes
 
-**Campaign dates:** December 3, 2026 to January 1, 2027
+**Coupon dates:** December 14, 2026 to December 31, 2026
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -218,27 +170,12 @@ US shoppers can also compare [eligible Global monthly offers](#global-december-m
 **Currency:** CAD
 
 <a id="gift-season-canada" name="gift-season-canada"></a>
-
-### Canada Gift Season Promo Codes
-
-**Campaign dates:** December 7-14, 2026  
-**Status:** Upcoming as of December 6, 2026
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **C$3 off orders C$26+** | `IFPFIF41`<br>`IFPFW1UC` |
-| **C$6 off orders C$56+** | `IFP2HMBU`<br>`IFPCCS6C` |
-| **C$13 off orders C$114+** | `IFPBGRTP`<br>`IFPIWT1S` |
-| **C$20 off orders C$186+** | `IFPF88LU`<br>`IFP9LOVB` |
-| **C$40 off orders C$322+** | `IFPTVV26`<br>`IFPMPSL2` |
-| **C$51 off orders C$458+** | `IFPNU8SS`<br>`IFP3QMDO` |
-| **C$72 off orders C$658+** | `IFPPJP9Z`<br>`IFPARUNC` |
-
+<a id="canada-gift-season-promo-codes" name="canada-gift-season-promo-codes"></a>
 <a id="december-monthly-canada" name="december-monthly-canada"></a>
 
 ### Canada December Monthly Promo Codes
 
-**Campaign dates:** December 3, 2026 to January 1, 2027
+**Coupon dates:** December 14, 2026 to December 31, 2026
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -266,27 +203,12 @@ US shoppers can also compare [eligible Global monthly offers](#global-december-m
 **Currency:** SAR
 
 <a id="gift-season-saudi-arabia" name="gift-season-saudi-arabia"></a>
-
-### Saudi Arabia Gift Season Promo Codes
-
-**Campaign dates:** December 7-14, 2026  
-**Status:** Upcoming as of December 6, 2026
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **SAR8 off orders SAR68+** | `IFPFIF41`<br>`IFPFW1UC` |
-| **SAR15 off orders SAR145+** | `IFP2HMBU`<br>`IFPCCS6C` |
-| **SAR35 off orders SAR300+** | `IFPBGRTP`<br>`IFPIWT1S` |
-| **SAR55 off orders SAR490+** | `IFPF88LU`<br>`IFP9LOVB` |
-| **SAR105 off orders SAR845+** | `IFPTVV26`<br>`IFPMPSL2` |
-| **SAR135 off orders SAR1,200+** | `IFPNU8SS`<br>`IFP3QMDO` |
-| **SAR190 off orders SAR1,730+** | `IFPPJP9Z`<br>`IFPARUNC` |
-
+<a id="saudi-arabia-gift-season-promo-codes" name="saudi-arabia-gift-season-promo-codes"></a>
 <a id="december-monthly-saudi-arabia" name="december-monthly-saudi-arabia"></a>
 
 ### Saudi Arabia December Monthly Promo Codes
 
-**Campaign dates:** December 3, 2026 to January 1, 2027
+**Coupon dates:** December 14, 2026 to December 31, 2026
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -314,27 +236,12 @@ US shoppers can also compare [eligible Global monthly offers](#global-december-m
 **Currency:** UAH
 
 <a id="gift-season-ukraine" name="gift-season-ukraine"></a>
-
-### Ukraine Gift Season Promo Codes
-
-**Campaign dates:** December 7-14, 2026  
-**Status:** Upcoming as of December 6, 2026
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **грн.80 off orders грн.807+** | `IFPFIF41`<br>`IFPFW1UC` |
-| **грн.177 off orders грн.1,775+** | `IFP2HMBU`<br>`IFPCCS6C` |
-| **грн.403 off orders грн.3,590+** | `IFPBGRTP`<br>`IFPIWT1S` |
-| **грн.645 off orders грн.5,849+** | `IFPF88LU`<br>`IFP9LOVB` |
-| **грн.1,250 off orders грн.10,084+** | `IFPTVV26`<br>`IFPMPSL2` |
-| **грн.1,613 off orders грн.14,360+** | `IFPNU8SS`<br>`IFP3QMDO` |
-| **грн.2,258 off orders грн.20,653+** | `IFPPJP9Z`<br>`IFPARUNC` |
-
+<a id="ukraine-gift-season-promo-codes" name="ukraine-gift-season-promo-codes"></a>
 <a id="december-monthly-ukraine" name="december-monthly-ukraine"></a>
 
 ### Ukraine December Monthly Promo Codes
 
-**Campaign dates:** December 3, 2026 to January 1, 2027
+**Coupon dates:** December 14, 2026 to December 31, 2026
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -362,27 +269,12 @@ US shoppers can also compare [eligible Global monthly offers](#global-december-m
 **Currency:** PLN
 
 <a id="gift-season-poland" name="gift-season-poland"></a>
-
-### Poland Gift Season Promo Codes
-
-**Campaign dates:** December 7-14, 2026  
-**Status:** Upcoming as of December 6, 2026
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **8 zł off orders 75 zł+** | `IFPFIF41`<br>`IFPFW1UC` |
-| **16 zł off orders 160 zł+** | `IFP2HMBU`<br>`IFPCCS6C` |
-| **38 zł off orders 330 zł+** | `IFPBGRTP`<br>`IFPIWT1S` |
-| **60 zł off orders 530 zł+** | `IFPF88LU`<br>`IFP9LOVB` |
-| **115 zł off orders 920 zł+** | `IFPTVV26`<br>`IFPMPSL2` |
-| **150 zł off orders 1,300 zł+** | `IFPNU8SS`<br>`IFP3QMDO` |
-| **205 zł off orders 1,800 zł+** | `IFPPJP9Z`<br>`IFPARUNC` |
-
+<a id="poland-gift-season-promo-codes" name="poland-gift-season-promo-codes"></a>
 <a id="december-monthly-poland" name="december-monthly-poland"></a>
 
 ### Poland December Monthly Promo Codes
 
-**Campaign dates:** December 3, 2026 to January 1, 2027
+**Coupon dates:** December 14, 2026 to December 31, 2026
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -410,27 +302,12 @@ US shoppers can also compare [eligible Global monthly offers](#global-december-m
 **Currency:** GBP
 
 <a id="gift-season-uk" name="gift-season-uk"></a>
-
-### UK Gift Season Promo Codes
-
-**Campaign dates:** December 7-14, 2026  
-**Status:** Upcoming as of December 6, 2026
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **£2 off orders £14+** | `IFPFIF41`<br>`IFPFW1UC` |
-| **£3 off orders £30+** | `IFP2HMBU`<br>`IFPCCS6C` |
-| **£7 off orders £62+** | `IFPBGRTP`<br>`IFPIWT1S` |
-| **£10 off orders £100+** | `IFPF88LU`<br>`IFP9LOVB` |
-| **£22 off orders £175+** | `IFPTVV26`<br>`IFPMPSL2` |
-| **£30 off orders £245+** | `IFPNU8SS`<br>`IFP3QMDO` |
-| **£40 off orders £355+** | `IFPPJP9Z`<br>`IFPARUNC` |
-
+<a id="uk-gift-season-promo-codes" name="uk-gift-season-promo-codes"></a>
 <a id="december-monthly-uk" name="december-monthly-uk"></a>
 
 ### UK December Monthly Promo Codes
 
-**Campaign dates:** December 3, 2026 to January 1, 2027
+**Coupon dates:** December 14, 2026 to December 31, 2026
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -458,27 +335,12 @@ US shoppers can also compare [eligible Global monthly offers](#global-december-m
 **Currency:** AUD
 
 <a id="gift-season-australia" name="gift-season-australia"></a>
-
-### Australia Gift Season Promo Codes
-
-**Campaign dates:** December 7-14, 2026  
-**Status:** Upcoming as of December 6, 2026
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **AU$3 off orders AU$27+** | `IFPFIF41`<br>`IFPFW1UC` |
-| **AU$6 off orders AU$60+** | `IFP2HMBU`<br>`IFPCCS6C` |
-| **AU$14 off orders AU$120+** | `IFPBGRTP`<br>`IFPIWT1S` |
-| **AU$20 off orders AU$195+** | `IFPF88LU`<br>`IFP9LOVB` |
-| **AU$42 off orders AU$340+** | `IFPTVV26`<br>`IFPMPSL2` |
-| **AU$55 off orders AU$485+** | `IFPNU8SS`<br>`IFP3QMDO` |
-| **AU$75 off orders AU$695+** | `IFPPJP9Z`<br>`IFPARUNC` |
-
+<a id="australia-gift-season-promo-codes" name="australia-gift-season-promo-codes"></a>
 <a id="december-monthly-australia" name="december-monthly-australia"></a>
 
 ### Australia December Monthly Promo Codes
 
-**Campaign dates:** December 3, 2026 to January 1, 2027
+**Coupon dates:** December 14, 2026 to December 31, 2026
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -506,27 +368,12 @@ US shoppers can also compare [eligible Global monthly offers](#global-december-m
 **Currency:** CHF
 
 <a id="gift-season-switzerland" name="gift-season-switzerland"></a>
-
-### Switzerland Gift Season Promo Codes
-
-**Campaign dates:** December 7-14, 2026  
-**Status:** Upcoming as of December 6, 2026
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **CHF 1 off orders CHF 15+** | `IFPFIF41`<br>`IFPFW1UC` |
-| **CHF 3 off orders CHF 32+** | `IFP2HMBU`<br>`IFPCCS6C` |
-| **CHF 7 off orders CHF 63+** | `IFPBGRTP`<br>`IFPIWT1S` |
-| **CHF 11 off orders CHF 103+** | `IFPF88LU`<br>`IFP9LOVB` |
-| **CHF 21 off orders CHF 177+** | `IFPTVV26`<br>`IFPMPSL2` |
-| **CHF 28 off orders CHF 252+** | `IFPNU8SS`<br>`IFP3QMDO` |
-| **CHF 39 off orders CHF 362+** | `IFPPJP9Z`<br>`IFPARUNC` |
-
+<a id="switzerland-gift-season-promo-codes" name="switzerland-gift-season-promo-codes"></a>
 <a id="december-monthly-switzerland" name="december-monthly-switzerland"></a>
 
 ### Switzerland December Monthly Promo Codes
 
-**Campaign dates:** December 3, 2026 to January 1, 2027
+**Coupon dates:** December 14, 2026 to December 31, 2026
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -551,27 +398,12 @@ US shoppers can also compare [eligible Global monthly offers](#global-december-m
 **Currency:** AED
 
 <a id="gift-season-uae" name="gift-season-uae"></a>
-
-### UAE Gift Season Promo Codes
-
-**Campaign dates:** December 7-14, 2026  
-**Status:** Upcoming as of December 6, 2026
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **AED6 off orders AED61+** | `IFPFIF41`<br>`IFPFW1UC` |
-| **AED13 off orders AED134+** | `IFP2HMBU`<br>`IFPCCS6C` |
-| **AED30 off orders AED270+** | `IFPBGRTP`<br>`IFPIWT1S` |
-| **AED48 off orders AED440+** | `IFPF88LU`<br>`IFP9LOVB` |
-| **AED93 off orders AED757+** | `IFPTVV26`<br>`IFPMPSL2` |
-| **AED121 off orders AED1,078+** | `IFPNU8SS`<br>`IFP3QMDO` |
-| **AED169 off orders AED1,551+** | `IFPPJP9Z`<br>`IFPARUNC` |
-
+<a id="uae-gift-season-promo-codes" name="uae-gift-season-promo-codes"></a>
 <a id="december-monthly-uae" name="december-monthly-uae"></a>
 
 ### UAE December Monthly Promo Codes
 
-**Campaign dates:** December 3, 2026 to January 1, 2027
+**Coupon dates:** December 14, 2026 to December 31, 2026
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -599,27 +431,12 @@ US shoppers can also compare [eligible Global monthly offers](#global-december-m
 **Currency:** BRL
 
 <a id="gift-season-brazil" name="gift-season-brazil"></a>
-
-### Brazil Gift Season Promo Codes
-
-**Campaign dates:** December 7-14, 2026  
-**Status:** Upcoming as of December 6, 2026
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **R$10 off orders R$100+** | `IFPFIF41`<br>`IFPFW1UC` |
-| **R$22 off orders R$220+** | `IFP2HMBU`<br>`IFPCCS6C` |
-| **R$50 off orders R$445+** | `IFPBGRTP`<br>`IFPIWT1S` |
-| **R$80 off orders R$725+** | `IFPF88LU`<br>`IFP9LOVB` |
-| **R$155 off orders R$1,250+** | `IFPTVV26`<br>`IFPMPSL2` |
-| **R$200 off orders R$1,780+** | `IFPNU8SS`<br>`IFP3QMDO` |
-| **R$280 off orders R$2,560+** | `IFPPJP9Z`<br>`IFPARUNC` |
-
+<a id="brazil-gift-season-promo-codes" name="brazil-gift-season-promo-codes"></a>
 <a id="december-monthly-brazil" name="december-monthly-brazil"></a>
 
 ### Brazil December Monthly Promo Codes
 
-**Campaign dates:** December 3, 2026 to January 1, 2027
+**Coupon dates:** December 14, 2026 to December 31, 2026
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -644,27 +461,12 @@ US shoppers can also compare [eligible Global monthly offers](#global-december-m
 **Currency:** OMR
 
 <a id="gift-season-oman" name="gift-season-oman"></a>
-
-### Oman Gift Season Promo Codes
-
-**Campaign dates:** December 7-14, 2026  
-**Status:** Upcoming as of December 6, 2026
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **OMR0.65 off orders OMR7+** | `IFPFIF41`<br>`IFPFW1UC` |
-| **OMR1 off orders OMR15+** | `IFP2HMBU`<br>`IFPCCS6C` |
-| **OMR3 off orders OMR29+** | `IFPBGRTP`<br>`IFPIWT1S` |
-| **OMR5 off orders OMR47+** | `IFPF88LU`<br>`IFP9LOVB` |
-| **OMR10 off orders OMR81+** | `IFPTVV26`<br>`IFPMPSL2` |
-| **OMR12 off orders OMR116+** | `IFPNU8SS`<br>`IFP3QMDO` |
-| **OMR18 off orders OMR166+** | `IFPPJP9Z`<br>`IFPARUNC` |
-
+<a id="oman-gift-season-promo-codes" name="oman-gift-season-promo-codes"></a>
 <a id="december-monthly-oman" name="december-monthly-oman"></a>
 
 ### Oman December Monthly Promo Codes
 
-**Campaign dates:** December 3, 2026 to January 1, 2027
+**Coupon dates:** December 14, 2026 to December 31, 2026
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -689,27 +491,12 @@ US shoppers can also compare [eligible Global monthly offers](#global-december-m
 **Currency:** KWD
 
 <a id="gift-season-kuwait" name="gift-season-kuwait"></a>
-
-### Kuwait Gift Season Promo Codes
-
-**Campaign dates:** December 7-14, 2026  
-**Status:** Upcoming as of December 6, 2026
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **KWD0.52 off orders KWD6+** | `IFPFIF41`<br>`IFPFW1UC` |
-| **KWD1 off orders KWD12+** | `IFP2HMBU`<br>`IFPCCS6C` |
-| **KWD2 off orders KWD23+** | `IFPBGRTP`<br>`IFPIWT1S` |
-| **KWD4 off orders KWD38+** | `IFPF88LU`<br>`IFP9LOVB` |
-| **KWD8 off orders KWD65+** | `IFPTVV26`<br>`IFPMPSL2` |
-| **KWD10 off orders KWD92+** | `IFPNU8SS`<br>`IFP3QMDO` |
-| **KWD14 off orders KWD133+** | `IFPPJP9Z`<br>`IFPARUNC` |
-
+<a id="kuwait-gift-season-promo-codes" name="kuwait-gift-season-promo-codes"></a>
 <a id="december-monthly-kuwait" name="december-monthly-kuwait"></a>
 
 ### Kuwait December Monthly Promo Codes
 
-**Campaign dates:** December 3, 2026 to January 1, 2027
+**Coupon dates:** December 14, 2026 to December 31, 2026
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -737,27 +524,12 @@ US shoppers can also compare [eligible Global monthly offers](#global-december-m
 **Currency:** MXN
 
 <a id="gift-season-mexico" name="gift-season-mexico"></a>
-
-### Mexico Gift Season Promo Codes
-
-**Campaign dates:** December 7-14, 2026  
-**Status:** Upcoming as of December 6, 2026
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **MX$40 off orders MX$355+** | `IFPFIF41`<br>`IFPFW1UC` |
-| **MX$80 off orders MX$760+** | `IFP2HMBU`<br>`IFPCCS6C` |
-| **MX$180 off orders MX$1,570+** | `IFPBGRTP`<br>`IFPIWT1S` |
-| **MX$275 off orders MX$2,550+** | `IFPF88LU`<br>`IFP9LOVB` |
-| **MX$550 off orders MX$4,425+** | `IFPTVV26`<br>`IFPMPSL2` |
-| **MX$700 off orders MX$6,290+** | `IFPNU8SS`<br>`IFP3QMDO` |
-| **MX$980 off orders MX$9,000+** | `IFPPJP9Z`<br>`IFPARUNC` |
-
+<a id="mexico-gift-season-promo-codes" name="mexico-gift-season-promo-codes"></a>
 <a id="december-monthly-mexico" name="december-monthly-mexico"></a>
 
 ### Mexico December Monthly Promo Codes
 
-**Campaign dates:** December 3, 2026 to January 1, 2027
+**Coupon dates:** December 14, 2026 to December 31, 2026
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -782,27 +554,12 @@ US shoppers can also compare [eligible Global monthly offers](#global-december-m
 **Currency:** QAR
 
 <a id="gift-season-qatar" name="gift-season-qatar"></a>
-
-### Qatar Gift Season Promo Codes
-
-**Campaign dates:** December 7-14, 2026  
-**Status:** Upcoming as of December 6, 2026
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **QAR6 off orders QAR62+** | `IFPFIF41`<br>`IFPFW1UC` |
-| **QAR13 off orders QAR135+** | `IFP2HMBU`<br>`IFPCCS6C` |
-| **QAR30 off orders QAR273+** | `IFPBGRTP`<br>`IFPIWT1S` |
-| **QAR49 off orders QAR445+** | `IFPF88LU`<br>`IFP9LOVB` |
-| **QAR95 off orders QAR767+** | `IFPTVV26`<br>`IFPMPSL2` |
-| **QAR122 off orders QAR1,092+** | `IFPNU8SS`<br>`IFP3QMDO` |
-| **QAR171 off orders QAR1,570+** | `IFPPJP9Z`<br>`IFPARUNC` |
-
+<a id="qatar-gift-season-promo-codes" name="qatar-gift-season-promo-codes"></a>
 <a id="december-monthly-qatar" name="december-monthly-qatar"></a>
 
 ### Qatar December Monthly Promo Codes
 
-**Campaign dates:** December 3, 2026 to January 1, 2027
+**Coupon dates:** December 14, 2026 to December 31, 2026
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -827,27 +584,12 @@ US shoppers can also compare [eligible Global monthly offers](#global-december-m
 **Currency:** BHD
 
 <a id="gift-season-bahrain" name="gift-season-bahrain"></a>
-
-### Bahrain Gift Season Promo Codes
-
-**Campaign dates:** December 7-14, 2026  
-**Status:** Upcoming as of December 6, 2026
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **BHD0.63 off orders BHD7+** | `IFPFIF41`<br>`IFPFW1UC` |
-| **BHD1 off orders BHD14+** | `IFP2HMBU`<br>`IFPCCS6C` |
-| **BHD3 off orders BHD29+** | `IFPBGRTP`<br>`IFPIWT1S` |
-| **BHD5 off orders BHD46+** | `IFPF88LU`<br>`IFP9LOVB` |
-| **BHD9 off orders BHD80+** | `IFPTVV26`<br>`IFPMPSL2` |
-| **BHD12 off orders BHD113+** | `IFPNU8SS`<br>`IFP3QMDO` |
-| **BHD17 off orders BHD163+** | `IFPPJP9Z`<br>`IFPARUNC` |
-
+<a id="bahrain-gift-season-promo-codes" name="bahrain-gift-season-promo-codes"></a>
 <a id="december-monthly-bahrain" name="december-monthly-bahrain"></a>
 
 ### Bahrain December Monthly Promo Codes
 
-**Campaign dates:** December 3, 2026 to January 1, 2027
+**Coupon dates:** December 14, 2026 to December 31, 2026
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -875,27 +617,12 @@ US shoppers can also compare [eligible Global monthly offers](#global-december-m
 **Currency:** CLP
 
 <a id="gift-season-chile" name="gift-season-chile"></a>
-
-### Chile Gift Season Promo Codes
-
-**Campaign dates:** December 7-14, 2026  
-**Status:** Upcoming as of December 6, 2026
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **CLP$2,060 off orders CLP$18,540+** | `IFPFIF41`<br>`IFPFW1UC` |
-| **CLP$4,120 off orders CLP$40,170+** | `IFP2HMBU`<br>`IFPCCS6C` |
-| **CLP$9,270 off orders CLP$82,400+** | `IFPBGRTP`<br>`IFPIWT1S` |
-| **CLP$14,420 off orders CLP$133,900+** | `IFPF88LU`<br>`IFP9LOVB` |
-| **CLP$28,840 off orders CLP$231,750+** | `IFPTVV26`<br>`IFPMPSL2` |
-| **CLP$37,080 off orders CLP$329,600+** | `IFPNU8SS`<br>`IFP3QMDO` |
-| **CLP$51,500 off orders CLP$473,800+** | `IFPPJP9Z`<br>`IFPARUNC` |
-
+<a id="chile-gift-season-promo-codes" name="chile-gift-season-promo-codes"></a>
 <a id="december-monthly-chile" name="december-monthly-chile"></a>
 
 ### Chile December Monthly Promo Codes
 
-**Campaign dates:** December 3, 2026 to January 1, 2027
+**Coupon dates:** December 14, 2026 to December 31, 2026
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -920,27 +647,12 @@ US shoppers can also compare [eligible Global monthly offers](#global-december-m
 **Currency:** HUF
 
 <a id="gift-season-hungary" name="gift-season-hungary"></a>
-
-### Hungary Gift Season Promo Codes
-
-**Campaign dates:** December 7-14, 2026  
-**Status:** Upcoming as of December 6, 2026
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **HUF570 off orders HUF5,705+** | `IFPFIF41`<br>`IFPFW1UC` |
-| **HUF1,255 off orders HUF12,550+** | `IFP2HMBU`<br>`IFPCCS6C` |
-| **HUF2,852 off orders HUF25,386+** | `IFPBGRTP`<br>`IFPIWT1S` |
-| **HUF4,563 off orders HUF41,358+** | `IFPF88LU`<br>`IFP9LOVB` |
-| **HUF8,842 off orders HUF71,307+** | `IFPTVV26`<br>`IFPMPSL2` |
-| **HUF11,409 off orders HUF101,541+** | `IFPNU8SS`<br>`IFP3QMDO` |
-| **HUF15,972 off orders HUF146,036+** | `IFPPJP9Z`<br>`IFPARUNC` |
-
+<a id="hungary-gift-season-promo-codes" name="hungary-gift-season-promo-codes"></a>
 <a id="december-monthly-hungary" name="december-monthly-hungary"></a>
 
 ### Hungary December Monthly Promo Codes
 
-**Campaign dates:** December 3, 2026 to January 1, 2027
+**Coupon dates:** December 14, 2026 to December 31, 2026
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -965,27 +677,12 @@ US shoppers can also compare [eligible Global monthly offers](#global-december-m
 **Currency:** CZK
 
 <a id="gift-season-czech-republic" name="gift-season-czech-republic"></a>
-
-### Czech Republic Gift Season Promo Codes
-
-**Campaign dates:** December 7-14, 2026  
-**Status:** Upcoming as of December 6, 2026
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **CZK37 off orders CZK375+** | `IFPFIF41`<br>`IFPFW1UC` |
-| **CZK82 off orders CZK824+** | `IFP2HMBU`<br>`IFPCCS6C` |
-| **CZK187 off orders CZK1,666+** | `IFPBGRTP`<br>`IFPIWT1S` |
-| **CZK299 off orders CZK2,714+** | `IFPF88LU`<br>`IFP9LOVB` |
-| **CZK580 off orders CZK4,678+** | `IFPTVV26`<br>`IFPMPSL2` |
-| **CZK748 off orders CZK6,662+** | `IFPNU8SS`<br>`IFP3QMDO` |
-| **CZK1,047 off orders CZK9,581+** | `IFPPJP9Z`<br>`IFPARUNC` |
-
+<a id="czech-republic-gift-season-promo-codes" name="czech-republic-gift-season-promo-codes"></a>
 <a id="december-monthly-czech-republic" name="december-monthly-czech-republic"></a>
 
 ### Czech Republic December Monthly Promo Codes
 
-**Campaign dates:** December 3, 2026 to January 1, 2027
+**Coupon dates:** December 14, 2026 to December 31, 2026
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -1013,27 +710,12 @@ US shoppers can also compare [eligible Global monthly offers](#global-december-m
 **Currency:** JPY
 
 <a id="gift-season-japan" name="gift-season-japan"></a>
-
-### Japan Gift Season Promo Codes
-
-**Campaign dates:** December 7-14, 2026  
-**Status:** Upcoming as of December 6, 2026
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **267円 off orders 2,666円+** | `IFPFIF41`<br>`IFPFW1UC` |
-| **587円 off orders 5,866円+** | `IFP2HMBU`<br>`IFPCCS6C` |
-| **1,333円 off orders 11,865円+** | `IFPBGRTP`<br>`IFPIWT1S` |
-| **2,133円 off orders 19,330円+** | `IFPF88LU`<br>`IFP9LOVB` |
-| **4,133円 off orders 33,328円+** | `IFPTVV26`<br>`IFPMPSL2` |
-| **5,332円 off orders 47,459円+** | `IFPNU8SS`<br>`IFP3QMDO` |
-| **7,466円 off orders 68,256円+** | `IFPPJP9Z`<br>`IFPARUNC` |
-
+<a id="japan-gift-season-promo-codes" name="japan-gift-season-promo-codes"></a>
 <a id="december-monthly-japan" name="december-monthly-japan"></a>
 
 ### Japan December Monthly Promo Codes
 
-**Campaign dates:** December 3, 2026 to January 1, 2027
+**Coupon dates:** December 14, 2026 to December 31, 2026
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -1058,27 +740,12 @@ US shoppers can also compare [eligible Global monthly offers](#global-december-m
 **Currency:** SEK
 
 <a id="gift-season-sweden" name="gift-season-sweden"></a>
-
-### Sweden Gift Season Promo Codes
-
-**Campaign dates:** December 7-14, 2026  
-**Status:** Upcoming as of December 6, 2026
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **16 kr off orders 167 kr+** | `IFPFIF41`<br>`IFPFW1UC` |
-| **36 kr off orders 366 kr+** | `IFP2HMBU`<br>`IFPCCS6C` |
-| **83 kr off orders 741 kr+** | `IFPBGRTP`<br>`IFPIWT1S` |
-| **133 kr off orders 1,206 kr+** | `IFPF88LU`<br>`IFP9LOVB` |
-| **257 kr off orders 2,080 kr+** | `IFPTVV26`<br>`IFPMPSL2` |
-| **332 kr off orders 2,961 kr+** | `IFPNU8SS`<br>`IFP3QMDO` |
-| **465 kr off orders 4,259 kr+** | `IFPPJP9Z`<br>`IFPARUNC` |
-
+<a id="sweden-gift-season-promo-codes" name="sweden-gift-season-promo-codes"></a>
 <a id="december-monthly-sweden" name="december-monthly-sweden"></a>
 
 ### Sweden December Monthly Promo Codes
 
-**Campaign dates:** December 3, 2026 to January 1, 2027
+**Coupon dates:** December 14, 2026 to December 31, 2026
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -1099,15 +766,15 @@ US shoppers can also compare [eligible Global monthly offers](#global-december-m
 
 ## AliExpress December 2026 Sale Calendar
 
-| Promotion | Scheduled dates | Coupon status as of December 6 |
+| Promotion | Dates | Coupon status as of December 14 |
 | --- | --- | --- |
-| [December monthly promo codes](#global-december-monthly-promo-codes) | December 3, 2026 - January 1, 2027 | Current campaign |
-| [USA first-order coupons](#usa-first-order-promo-codes) | Through December 31, 2026 | Current offers |
-| [Gift Season / Christmas Sale](#global-gift-season-promo-codes) | December 7-14, 2026 | Upcoming |
+| [December monthly promo codes](#global-december-monthly-promo-codes) | December 14, 2026 to December 31, 2026 | Current offers |
+| [USA first-order coupons](#usa-first-order-promo-codes) | December 14, 2026 to December 31, 2026 | Current offers |
+| Gift Season / Christmas Sale | December 7, 2026 to December 14, 2026 | Ended |
 
 The promotional calendar also lists Snowfall Offers, Sunshine Savings, Los Reyes Magos, Brand Day and Payday. Additional coupon details will be added when available.
 
-![AliExpress December 2026 sale calendar showing monthly promotions, Gift Season and upcoming sales](https://image.noelshack.com/fichiers/2026/49/3/1796231771-aliexpress-december-2026-promotional-calendar.jpg)
+![AliExpress December 2026 promotional calendar showing monthly coupons and other scheduled sales](https://image.noelshack.com/fichiers/2026/49/3/1796231771-aliexpress-december-2026-promotional-calendar.jpg)
 
 ---
 
@@ -1124,7 +791,7 @@ The promotional calendar also lists Snowfall Offers, Sunshine Savings, Los Reyes
 
 ### When do AliExpress December 2026 promo codes expire?
 
-The [December monthly coupon campaign](#aliexpress-december-2026-coupon-codes) runs from December 3, 2026 to January 1, 2027. USA first-order offers are listed through December 31, 2026. Individual codes may reach their redemption limits before the campaign ends.
+The [December monthly coupons](#aliexpress-december-2026-coupon-codes) and [USA first-order offers](#usa-first-order-promo-codes) listed in this update cover December 14, 2026 to December 31, 2026. Individual codes may reach their redemption limits before the listed end date.
 
 <a id="biggest-december-discounts" name="biggest-december-discounts"></a>
 <a id="biggest-aliexpress-discounts" name="biggest-aliexpress-discounts"></a>
@@ -1133,42 +800,42 @@ The [December monthly coupon campaign](#aliexpress-december-2026-coupon-codes) r
 
 ### Biggest AliExpress Discounts December 2026
 
-Compare the highest Gift Season and regular monthly discount tiers by shipping country and currency. First-order offers are listed separately.
+Compare the highest monthly discount tiers by shipping country and currency. First-order offers are listed separately.
 
-| Country or region | Gift Season maximum | Monthly maximum |
-| --- | --- | --- |
-| [Global (USD)](#aliexpress-global-promo-codes) | $50 off $460+ | $70 off $699+ |
-| [USA (USD)](#aliexpress-usa-promo-codes) | $50 off $460+ | $58 off $420+ |
-| [Europe (EUR)](#aliexpress-europe-promo-codes) | €50 off €460+ | €66 off €663+ |
-| [Canada (CAD)](#aliexpress-canada-promo-codes) | C$72 off C$658+ | C$102 off C$1,024+ |
-| [Saudi Arabia (SAR)](#aliexpress-saudi-arabia-promo-codes) | SAR190 off SAR1,730+ | SAR269 off SAR2,694+ |
-| [Ukraine (UAH)](#aliexpress-ukraine-promo-codes) | грн.2,258 off грн.20,653+ | грн.3,476 off грн.34,716+ |
-| [Poland (PLN)](#aliexpress-poland-promo-codes) | 205 zł off 1,800 zł+ | 287 zł off 2,873 zł+ |
-| [UK (GBP)](#aliexpress-uk-promo-codes) | £40 off £355+ | £55 off £556+ |
-| [Australia (AUD)](#aliexpress-australia-promo-codes) | AU$75 off AU$695+ | AU$107 off AU$1,071+ |
-| [Switzerland (CHF)](#aliexpress-switzerland-promo-codes) | CHF 39 off CHF 362+ | CHF 60 off CHF 608+ |
-| [UAE (AED)](#aliexpress-uae-promo-codes) | AED169 off AED1,551+ | AED264 off AED2,645+ |
-| [Brazil (BRL)](#aliexpress-brazil-promo-codes) | R$280 off R$2,560+ | R$430 off R$4,304+ |
-| [Oman (OMR)](#aliexpress-oman-promo-codes) | OMR18 off OMR166+ | OMR27 off OMR279+ |
-| [Kuwait (KWD)](#aliexpress-kuwait-promo-codes) | KWD14 off KWD133+ | KWD22 off KWD228+ |
-| [Mexico (MXN)](#aliexpress-mexico-promo-codes) | MX$980 off MX$9,000+ | MX$1,316 off MX$13,150+ |
-| [Qatar (QAR)](#aliexpress-qatar-promo-codes) | QAR171 off QAR1,570+ | QAR264 off QAR2,637+ |
-| [Bahrain (BHD)](#aliexpress-bahrain-promo-codes) | BHD17 off BHD163+ | BHD27 off BHD273+ |
-| [Chile (CLP)](#aliexpress-chile-promo-codes) | CLP$51,500 off CLP$473,800+ | CLP$74,227 off CLP$741,209+ |
-| [Hungary (HUF)](#aliexpress-hungary-promo-codes) | HUF15,972 off HUF146,036+ | HUF23,996 off HUF239,624+ |
-| [Czech Republic (CZK)](#aliexpress-czech-republic-promo-codes) | CZK1,047 off CZK9,581+ | CZK1,612 off CZK16,105+ |
-| [Japan (JPY)](#aliexpress-japan-promo-codes) | 7,466円 off 68,256円+ | 11,490円 off 114,737円+ |
-| [Sweden (SEK)](#aliexpress-sweden-promo-codes) | 465 kr off 4,259 kr+ | 744 kr off 7,432 kr+ |
+| Country or region | Monthly maximum |
+| --- | --- |
+| [Global (USD)](#aliexpress-global-promo-codes) | $70 off $699+ |
+| [USA (USD)](#aliexpress-usa-promo-codes) | $58 off $420+ |
+| [Europe (EUR)](#aliexpress-europe-promo-codes) | €66 off €663+ |
+| [Canada (CAD)](#aliexpress-canada-promo-codes) | C$102 off C$1,024+ |
+| [Saudi Arabia (SAR)](#aliexpress-saudi-arabia-promo-codes) | SAR269 off SAR2,694+ |
+| [Ukraine (UAH)](#aliexpress-ukraine-promo-codes) | грн.3,476 off грн.34,716+ |
+| [Poland (PLN)](#aliexpress-poland-promo-codes) | 287 zł off 2,873 zł+ |
+| [UK (GBP)](#aliexpress-uk-promo-codes) | £55 off £556+ |
+| [Australia (AUD)](#aliexpress-australia-promo-codes) | AU$107 off AU$1,071+ |
+| [Switzerland (CHF)](#aliexpress-switzerland-promo-codes) | CHF 60 off CHF 608+ |
+| [UAE (AED)](#aliexpress-uae-promo-codes) | AED264 off AED2,645+ |
+| [Brazil (BRL)](#aliexpress-brazil-promo-codes) | R$430 off R$4,304+ |
+| [Oman (OMR)](#aliexpress-oman-promo-codes) | OMR27 off OMR279+ |
+| [Kuwait (KWD)](#aliexpress-kuwait-promo-codes) | KWD22 off KWD228+ |
+| [Mexico (MXN)](#aliexpress-mexico-promo-codes) | MX$1,316 off MX$13,150+ |
+| [Qatar (QAR)](#aliexpress-qatar-promo-codes) | QAR264 off QAR2,637+ |
+| [Bahrain (BHD)](#aliexpress-bahrain-promo-codes) | BHD27 off BHD273+ |
+| [Chile (CLP)](#aliexpress-chile-promo-codes) | CLP$74,227 off CLP$741,209+ |
+| [Hungary (HUF)](#aliexpress-hungary-promo-codes) | HUF23,996 off HUF239,624+ |
+| [Czech Republic (CZK)](#aliexpress-czech-republic-promo-codes) | CZK1,612 off CZK16,105+ |
+| [Japan (JPY)](#aliexpress-japan-promo-codes) | 11,490円 off 114,737円+ |
+| [Sweden (SEK)](#aliexpress-sweden-promo-codes) | 744 kr off 7,432 kr+ |
 
 <a id="what-are-the-aliexpress-black-friday-promo-codes-for-2026" name="what-are-the-aliexpress-black-friday-promo-codes-for-2026"></a>
 
 ### What are the AliExpress promo codes for the USA in December 2026?
 
-The [USA monthly coupons](#usa-december-monthly-promo-codes) include $2 off $15+ with `IFPHA9LG` or `IFPLRL3T`, $14 off $100+ with `IFP4S5O0` or `IFPSGCQN`, and $58 off $420+ with `IFPUKIQR` or `IFPSP0KU`. There are seven regular monthly tiers, seven Gift Season tiers (up to $50 off $460+) and three separate first-order offers.
+The [USA monthly coupons](#usa-december-monthly-promo-codes) include $2 off $15+ with `IFPHA9LG` or `IFPLRL3T`, $14 off $100+ with `IFP4S5O0` or `IFPSGCQN`, and $58 off $420+ with `IFPUKIQR` or `IFPSP0KU`. There are seven regular monthly tiers and three separate first-order offers for eligible new US customers.
 
 ### Do AliExpress Global promo codes work in the USA?
 
-Yes, eligible US shoppers can also try the [Global monthly codes](#global-december-monthly-promo-codes). For example, `IFPWGM6G` or `IFPHLZ1Y` offers $70 off $699+. For an eligible $420 order, the USA-specific $58 coupon offers a larger discount than the Global $40 tier ($369 minimum). Compare the highest eligible tier in both tables and apply one code at checkout.
+Eligible US shoppers can also try the [Global monthly codes](#global-december-monthly-promo-codes), subject to shipping-country eligibility at checkout. For example, `IFPWGM6G` or `IFPHLZ1Y` offers $70 off $699+ where eligible. For an eligible $420 order, the USA-specific $58 coupon offers a larger discount than the Global $40 tier ($369 minimum). Compare the highest eligible tier in both tables and apply one code at checkout.
 
 ### What are the AliExpress Global promo codes for December 2026?
 
@@ -1195,16 +862,17 @@ The [UK discount codes](#aliexpress-uk-promo-codes) range from £2 off £24+ to 
 Yes. [Australia](#aliexpress-australia-promo-codes) has monthly coupon discounts of up to AU$107 off AU$1,071+. This guide also includes local-currency tables for [Ukraine](#aliexpress-ukraine-promo-codes), [Saudi Arabia](#aliexpress-saudi-arabia-promo-codes), [Switzerland](#aliexpress-switzerland-promo-codes), [Japan](#aliexpress-japan-promo-codes), [Poland](#aliexpress-poland-promo-codes), [Brazil](#aliexpress-brazil-promo-codes), [Mexico](#aliexpress-mexico-promo-codes) and [Chile](#aliexpress-chile-promo-codes), plus [UAE](#aliexpress-uae-promo-codes), [Oman](#aliexpress-oman-promo-codes), [Kuwait](#aliexpress-kuwait-promo-codes), [Qatar](#aliexpress-qatar-promo-codes), [Bahrain](#aliexpress-bahrain-promo-codes), [Hungary](#aliexpress-hungary-promo-codes), [Czech Republic](#aliexpress-czech-republic-promo-codes) and [Sweden](#aliexpress-sweden-promo-codes).
 
 <a id="when-is-the-aliexpress-gift-season-sale" name="when-is-the-aliexpress-gift-season-sale"></a>
+<a id="when-is-the-aliexpress-christmas--gift-season-sale-in-december-2026" name="when-is-the-aliexpress-christmas--gift-season-sale-in-december-2026"></a>
 
-### When is the AliExpress Christmas / Gift Season Sale in December 2026?
+### Is the AliExpress Christmas / Gift Season Sale over?
 
-Gift Season is scheduled for December 7-14, 2026. The [Global Gift Season coupon table](#global-gift-season-promo-codes) lists seven USD tiers from $2 off $18+ to $50 off $460+. USA and local-currency Gift Season tables are also included above. These offers are not active as of December 6, 2026. See the [sale calendar](#aliexpress-december-2026-sale-calendar) for upcoming promotions.
+Yes. Gift Season ran from December 7, 2026 to December 14, 2026 and has ended. Its expired coupon codes have been removed from the current tables. Use the [December monthly coupons](#global-december-monthly-promo-codes) for current offers and check the [sale calendar](#aliexpress-december-2026-sale-calendar) for other promotions.
 
 <a id="do-i-need-separate-aliexpress-cyber-monday-coupon-codes" name="do-i-need-separate-aliexpress-cyber-monday-coupon-codes"></a>
 
 ### Are there AliExpress promo codes for existing customers in December 2026?
 
-Yes. The regular December monthly codes are available to eligible existing customers and other qualifying buyers. They are not limited to first-time shoppers. The upcoming Gift Season offers are listed separately; check their activation date before using them.
+Yes. The regular December monthly codes are available to eligible existing customers and other qualifying buyers. They are not limited to first-time shoppers. Check your regional table for available discounts and minimum order requirements.
 
 <a id="are-there-separate-promo-codes-for-new-users" name="are-there-separate-promo-codes-for-new-users"></a>
 <a id="black-friday-global-new-users" name="black-friday-global-new-users"></a>
@@ -1249,7 +917,7 @@ Yes. The regular December monthly codes are available to eligible existing custo
 
 ### Are there AliExpress first-order promo codes for new users in December 2026?
 
-Yes. Eligible first-time US shoppers can use `IFPNTMZD` or `IFP8H2NK` for $3 off $10+, `IFPAH632` or `IFPMPORN` for $5 off $20+, or `IFP6DHJU` or `IFPZB5X4` for $12 off $80+. The [USA first-order offers](#usa-first-order-promo-codes) run through December 31, subject to availability. No separate current first-order code list for other regions was provided for this update; eligible new customers can also check the regular monthly offers.
+Yes. Eligible first-time US shoppers can use `IFPNTMZD` or `IFP8H2NK` for $3 off $10+, `IFPAH632` or `IFPMPORN` for $5 off $20+, or `IFP6DHJU` or `IFPZB5X4` for $12 off $80+. The [USA first-order offers](#usa-first-order-promo-codes) are listed for December 14, 2026 to December 31, 2026, subject to availability. No separate current first-order code list for other regions was provided for this update; eligible new customers can also check the regular monthly offers.
 
 <a id="how-do-i-use-aliexpress-black-friday-promo-codes" name="how-do-i-use-aliexpress-black-friday-promo-codes"></a>
 <a id="how-do-i-use-aliexpress-coupon-codes-at-checkout" name="how-do-i-use-aliexpress-coupon-codes-at-checkout"></a>
@@ -1264,11 +932,11 @@ Yes. Eligible first-time US shoppers can use `IFPNTMZD` or `IFP8H2NK` for $3 off
 
 ### Can I use both AliExpress promo codes on the same order?
 
-No. The two codes in each table row are alternatives for the same discount, not stackable codes. If the first code fails, remove it and try the second. Monthly and Gift Season promo codes cannot be combined with each other on the same order.
+No. The two codes in each table row are alternatives for the same discount, not stackable codes. If the first code fails, remove it and try the second. Use one checkout promo code per order.
 
 ### Why is my AliExpress promo code not working?
 
-Check the shipping country, currency, qualifying subtotal, product eligibility, account requirements and activation dates. A code can also reach its redemption limit. Try the alternative code in the same row or another discount tier for which your order qualifies.
+Check the shipping country, currency, qualifying subtotal, product eligibility, account requirements and coupon dates. A code can also reach its redemption limit. Try the alternative code in the same row or another discount tier for which your order qualifies.
 
 ### Can I use AliExpress promo codes in my local currency?
 
@@ -1293,4 +961,3 @@ Offers are organized by campaign, shipping destination, currency and minimum spe
 ## November 2026 Double Eleven Archive
 
 The 11.11 sale ended on November 18, 2026. See the [November 2026 AliExpress 11.11 coupon code archive](https://aliexpresspromocodes.github.io/aliexpress-promo-codes/november-2026/) for earlier offers. For current discounts, use the December coupon tables above.
-
