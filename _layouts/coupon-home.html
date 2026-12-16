@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang | default: 'en-US' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }}</title>
+  {% seo title=false %}
+  <style>
+
+:root { color-scheme: light; --ink:#24292f; --muted:#57606a; --line:#d0d7de; --soft:#f6f8fa; --link:#0969da; }
+*, *::before, *::after { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body { margin:0; color:var(--ink); background:#fff; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif; font-size:16px; line-height:1.6; overflow-wrap:break-word; }
+.ax-shell { max-width:1012px; margin:0 auto; padding:28px 32px 64px; }
+main { min-width:0; }
+a { color:var(--link); text-underline-offset:2px; }
+a:hover { text-decoration:underline; }
+h1,h2,h3 { font-weight:650; line-height:1.25; margin:1.45em 0 .65em; scroll-margin-top:16px; }
+h1 { font-size:clamp(25px,4.5vw,34px); margin-top:.35em; padding-bottom:.4em; border-bottom:1px solid var(--line); }
+h2 { font-size:24px; padding-bottom:.3em; border-bottom:1px solid var(--line); }
+h3 { font-size:19px; }
+p { margin:0 0 16px; }
+img { display:block; max-width:100%; height:auto; margin:18px auto; border-radius:8px; }
+main img { width:auto; max-width:min(100%,820px); }
+hr { border:0; border-top:1px solid var(--line); margin:32px 0; }
+table { width:100%; border-collapse:collapse; margin:14px 0 22px; table-layout:fixed; }
+th,td { border:1px solid var(--line); padding:9px 12px; text-align:left; vertical-align:middle; overflow-wrap:anywhere; }
+th { background:var(--soft); font-weight:650; }
+tbody tr:nth-child(even) { background:var(--soft); }
+code { font: .9em ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace; background:#eaeef2; padding:2px 5px; border-radius:4px; }
+.ax-code-line { display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin:3px 0; }
+.ax-fields > div { min-width:0; }
+@media(max-width:600px) { .ax-shell { padding:16px 14px 40px; } body { font-size:15px; } h2 { font-size:21px; } h3 { font-size:18px; } th,td { padding:7px 6px; font-size:14px; } table:has(th:nth-child(3)) { table-layout:auto; } .ax-fields { grid-template-columns:minmax(0,1fr) !important; } }
+
+.ax-panel { border: 1px solid #8c959f; border-radius: 10px; padding: 16px; margin: 16px 0; }
+.ax-panel[hidden] { display: none; }
+.ax-fields { display: grid; grid-template-columns: repeat(auto-fit,minmax(180px,1fr)); gap: 12px; margin-bottom: 12px; }
+.ax-fields label { display: block; font-weight: 600; margin-bottom: 5px; }
+.ax-fields input, .ax-fields select { box-sizing: border-box; width: 100%; padding: 9px; font: inherit; color: inherit; background: transparent; border: 1px solid #8c959f; border-radius: 6px; }
+.ax-fields select option { color: #24292f; background: #fff; }
+.ax-primary, .ax-copy { font: inherit; cursor: pointer; border-radius: 6px; border: 1px solid #8c959f; }
+.ax-primary { padding: 8px 12px; color: white; background: #0969da; border-color: #0969da; margin: 0 12px 8px 0; }
+.ax-copy { padding: 2px 6px; font-size: 12px; color: inherit; background: transparent; white-space: nowrap; margin: 2px 0; }
+.ax-copy:hover, .ax-copy:focus-visible { border-color: #0969da; outline-color: #0969da; }
+#ax-result:not(:empty) { border-top: 1px solid #8c959f; padding-top: 12px; margin-top: 10px; overflow-wrap: anywhere; }
+#ax-result p { margin: 8px 0; }
+.ax-result-codes { display: flex; gap: 12px; flex-wrap: wrap; }
+.ax-brand { font-size: 16px; font-weight: 600; margin-bottom: 16px; }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://aliexpresspromocodes.github.io/aliexpress-promo-codes/#webpage",
+    "url": "https://aliexpresspromocodes.github.io/aliexpress-promo-codes/",
+    "name": {{ page.title | jsonify }},
+    "description": {{ page.description | jsonify }},
+    "dateModified": {{ page.last_modified_at | date: '%Y-%m-%d' | jsonify }},
+    "inLanguage": "en-US"
+  }
+  </script>
+</head>
+<body>
+  <div class="ax-shell">
+    <header><p class="ax-brand"><a href="{{ '/' | relative_url }}">AliExpress Promo Codes</a></p></header>
+    <main id="main-content">
+      {{ content | replace: 'href="https://s.click.aliexpress.com/', 'rel="sponsored" href="https://s.click.aliexpress.com/' }}
+    </main>
+  </div>
+<template id="ax-calculator-template">
+<div id="ax-calculator" class="ax-panel" hidden>
+  <form id="ax-form">
+    <div class="ax-fields">
+      <div><label for="ax-region">Region / currency</label><select id="ax-region"></select></div>
+      <div><label for="ax-order">Eligible subtotal</label><input id="ax-order" type="number" min="0" step="any" inputmode="decimal" placeholder="100" required /></div>
+    </div>
+    <button type="submit" class="ax-primary">Find best coupon</button>
+    <a id="ax-region-link" href="#aliexpress-global-promo-codes">View regional table</a>
+  </form>
+  <div id="ax-result" role="status" aria-live="polite"></div>
+</div>
+</template>
+<script>
+(() => {
+  'use strict';
+  const meta = [{"name": "Global (USD)", "currency": "USD", "heading": "global-december-monthly-promo-codes", "section": "aliexpress-global-promo-codes"}, {"name": "USA (USD)", "currency": "USD", "heading": "usa-december-monthly-promo-codes", "section": "aliexpress-usa-promo-codes"}, {"name": "USA first-order only (USD)", "currency": "USD", "heading": "usa-first-order-promo-codes", "section": "usa-first-order-promo-codes"}, {"name": "Europe (EUR)", "currency": "EUR", "heading": "europe-december-monthly-promo-codes", "section": "aliexpress-europe-promo-codes"}, {"name": "Canada (CAD)", "currency": "CAD", "heading": "canada-december-monthly-promo-codes", "section": "aliexpress-canada-promo-codes"}, {"name": "Saudi Arabia (SAR)", "currency": "SAR", "heading": "saudi-arabia-december-monthly-promo-codes", "section": "aliexpress-saudi-arabia-promo-codes"}, {"name": "Ukraine (UAH)", "currency": "UAH", "heading": "ukraine-december-monthly-promo-codes", "section": "aliexpress-ukraine-promo-codes"}, {"name": "Poland (PLN)", "currency": "PLN", "heading": "poland-december-monthly-promo-codes", "section": "aliexpress-poland-promo-codes"}, {"name": "UK (GBP)", "currency": "GBP", "heading": "uk-december-monthly-promo-codes", "section": "aliexpress-uk-promo-codes"}, {"name": "Australia (AUD)", "currency": "AUD", "heading": "australia-december-monthly-promo-codes", "section": "aliexpress-australia-promo-codes"}, {"name": "Switzerland (CHF)", "currency": "CHF", "heading": "switzerland-december-monthly-promo-codes", "section": "aliexpress-switzerland-promo-codes"}, {"name": "UAE (AED)", "currency": "AED", "heading": "uae-december-monthly-promo-codes", "section": "aliexpress-uae-promo-codes"}, {"name": "Brazil (BRL)", "currency": "BRL", "heading": "brazil-december-monthly-promo-codes", "section": "aliexpress-brazil-promo-codes"}, {"name": "Oman (OMR)", "currency": "OMR", "heading": "oman-december-monthly-promo-codes", "section": "aliexpress-oman-promo-codes"}, {"name": "Kuwait (KWD)", "currency": "KWD", "heading": "kuwait-december-monthly-promo-codes", "section": "aliexpress-kuwait-promo-codes"}, {"name": "Mexico (MXN)", "currency": "MXN", "heading": "mexico-december-monthly-promo-codes", "section": "aliexpress-mexico-promo-codes"}, {"name": "Qatar (QAR)", "currency": "QAR", "heading": "qatar-december-monthly-promo-codes", "section": "aliexpress-qatar-promo-codes"}, {"name": "Bahrain (BHD)", "currency": "BHD", "heading": "bahrain-december-monthly-promo-codes", "section": "aliexpress-bahrain-promo-codes"}, {"name": "Chile (CLP)", "currency": "CLP", "heading": "chile-december-monthly-promo-codes", "section": "aliexpress-chile-promo-codes"}, {"name": "Hungary (HUF)", "currency": "HUF", "heading": "hungary-december-monthly-promo-codes", "section": "aliexpress-hungary-promo-codes"}, {"name": "Czech Republic (CZK)", "currency": "CZK", "heading": "czech-republic-december-monthly-promo-codes", "section": "aliexpress-czech-republic-promo-codes"}, {"name": "Japan (JPY)", "currency": "JPY", "heading": "japan-december-monthly-promo-codes", "section": "aliexpress-japan-promo-codes"}, {"name": "Sweden (SEK)", "currency": "SEK", "heading": "sweden-december-monthly-promo-codes", "section": "aliexpress-sweden-promo-codes"}];
+  const heading = document.getElementById('find-the-best-aliexpress-coupon-for-your-order');
+  const template = document.getElementById('ax-calculator-template');
+  if (!heading || !template) return;
+  const description = heading.nextElementSibling;
+  (description && description.tagName === 'P' ? description : heading).after(template.content.cloneNode(true));
+  const panel = document.getElementById('ax-calculator');
+  const form = document.getElementById('ax-form');
+  const region = document.getElementById('ax-region');
+  const order = document.getElementById('ax-order');
+  const result = document.getElementById('ax-result');
+  const regionLink = document.getElementById('ax-region-link');
+  if (!panel || !form || !region || !order || !result || !regionLink) return;
+  function getTable(heading) {
+    let el = document.getElementById(heading);
+    if (!el) return null;
+    for (el = el.nextElementSibling; el; el = el.nextElementSibling) {
+      if (el.tagName === 'TABLE') return el;
+      if (/^H[1-6]$/.test(el.tagName)) return null;
+    }
+    return null;
+  }
+  function copyButton(code) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'ax-copy';
+    button.textContent = 'Copy';
+    button.setAttribute('aria-label', 'Copy coupon ' + code);
+    button.addEventListener('click', async () => {
+      try {
+        if (!navigator.clipboard || !window.isSecureContext) throw new Error('Clipboard unavailable');
+        await navigator.clipboard.writeText(code);
+        button.textContent = 'Copied!';
+      } catch (_) {
+        const field = document.createElement('textarea');
+        field.value = code;
+        field.style.position = 'fixed'; field.style.opacity = '0';
+        document.body.appendChild(field); field.select();
+        let copied = false;
+        try { copied = document.execCommand('copy'); } catch (_) {}
+        field.remove(); button.focus();
+        button.textContent = copied ? 'Copied!' : 'Copy manually';
+        if (!copied) window.prompt('Copy this coupon code:', code);
+      }
+      window.setTimeout(() => { button.textContent = 'Copy'; }, 1800);
+    });
+    return button;
+  }
+  const data = new Map();
+  meta.forEach(item => {
+    const table = getTable(item.heading);
+    if (!table) return;
+    const tiers = Array.from(table.querySelectorAll('tbody tr')).map(row => {
+      const cells = row.querySelectorAll('td');
+      if (cells.length !== 2) return null;
+      const amounts = cells[0].textContent.match(/\d[\d,]*(?:\.\d+)?/g);
+      const codeEls = Array.from(cells[1].querySelectorAll('code'));
+      if (!amounts || amounts.length !== 2 || codeEls.length !== 2) return null;
+      const [discount, minimum] = amounts.map(v => Number(v.replace(/,/g, '')));
+      if (!Number.isFinite(discount) || !Number.isFinite(minimum)) return null;
+      const codes = codeEls.map(el => el.textContent.trim());
+      cells[1].replaceChildren();
+      codeEls.forEach((el, i) => { const line = document.createElement('span'); line.className = 'ax-code-line'; line.append(el, document.createTextNode(' '), copyButton(codes[i])); cells[1].appendChild(line); });
+      return { discount, minimum, codes };
+    }).filter(Boolean).sort((a, b) => a.minimum - b.minimum);
+    if (!tiers.length) return;
+    data.set(item.heading, { ...item, tiers });
+    const option = document.createElement('option'); option.value = item.heading; option.textContent = item.name;
+    region.appendChild(option);
+  });
+  if (!data.size) return;
+  function format(amount, currency) {
+    return currency + ' ' + new Intl.NumberFormat('en-US', {maximumFractionDigits: 3}).format(amount);
+  }
+  function updateLink() {
+    const item = data.get(region.value);
+    if (item) regionLink.href = '#' + item.section;
+  }
+  function paragraph(message) {
+    const p = document.createElement('p'); p.textContent = message; result.appendChild(p);
+  }
+  function calculate() {
+    const item = data.get(region.value);
+    result.replaceChildren(); updateLink();
+    if (!item || order.value.trim() === '') { paragraph('Enter your eligible subtotal.'); return; }
+    const amount = Number(order.value);
+    if (!Number.isFinite(amount) || amount < 0) { paragraph('Enter a valid non-negative subtotal.'); return; }
+    const money = n => format(n, item.currency);
+    const best = item.tiers.filter(t => amount >= t.minimum).sort((a,b) => b.discount - a.discount || a.minimum - b.minimum)[0];
+    const next = item.tiers.find(t => t.minimum > amount && (!best || t.discount > best.discount));
+    if (!best) {
+      paragraph('No listed coupon qualifies for this subtotal.');
+    } else {
+      const title = document.createElement('strong'); title.textContent = 'Best listed discount: ' + money(best.discount); result.appendChild(title);
+      paragraph('Estimated subtotal after coupon: ' + money(amount - best.discount) + ' (' + (100 * best.discount / amount).toFixed(1) + '% savings).');
+      const codes = document.createElement('div'); codes.className = 'ax-result-codes';
+      best.codes.forEach(code => { const span = document.createElement('span'); const el = document.createElement('code'); el.textContent = code; span.append(el, document.createTextNode(' '), copyButton(code)); codes.appendChild(span); });
+      result.appendChild(codes);
+    }
+    if (next) paragraph('Next larger discount: ' + money(next.discount) + ' at ' + money(next.minimum) + ' (add ' + money(next.minimum - amount) + ' in eligible items).');
+    else if (best) paragraph('You qualify for the highest listed tier in this section.');
+    paragraph('Use one code. Availability, eligibility, exact thresholds and final charges are determined at checkout.');
+  }
+  form.addEventListener('submit', e => { e.preventDefault(); calculate(); });
+  region.addEventListener('change', () => { updateLink(); if (order.value !== '') calculate(); else result.replaceChildren(); });
+  order.addEventListener('input', () => { if (result.childNodes.length) calculate(); });
+  updateLink(); panel.hidden = false;
+})();
+</script>
+</body>
+</html>
