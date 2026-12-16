@@ -17,11 +17,11 @@ image: "https://image.noelshack.com/fichiers/2026/51/1/1797263004-aliexpress-pro
 
 **Last updated:** December 16, 2026
 
-Find AliExpress promo codes for December 2026 in 22 regional and currency sections. Monthly offers include **$70 off $699+ globally, $58 off $420+ in the USA and €66 off €663+ in Europe**. Eligible first-time US shoppers can save up to **$12 off $80+**.
+Save up to **$70 globally, $58 in the USA and €66 in Europe**. New US customers can save up to **$12 on their first order**.
 
-**Monthly campaign schedule:** December 3, 2026 to January 1, 2027 (January 1 cutoff in Eastern Time, subject to individual offer terms). **Current coupon listing:** December 16, 2026 to December 31, 2026. Exact cutoffs and stock depend on each offer; confirm at checkout. USA first-order coupons are also listed through December 31. The listing dates describe this update, not a confirmed new campaign launch.
+**Coupon dates:** December 16, 2026 to December 31, 2026.
 
-*Affiliate disclosure: This independent guide contains affiliate links. We may earn a commission from qualifying purchases.*
+*Disclosure: We may earn a commission through affiliate links.*
 
 [Find my best coupon](#find-the-best-aliexpress-coupon-for-your-order) · [USA first-order codes](#usa-first-order-promo-codes) · [Sale calendar](#aliexpress-december-2026-sale-calendar) · [Biggest discounts](#biggest-aliexpress-discounts-december-2026) · [How to use codes](#how-to-use-aliexpress-promo-codes) · [FAQ](#aliexpress-promo-codes-faq)
 
@@ -29,23 +29,16 @@ Find AliExpress promo codes for December 2026 in 22 regional and currency sectio
 
 <a id="coupon-calculator"></a>
 
-## Find the best AliExpress coupon for your order
+## Find the Best AliExpress Coupon for Your Order
 
-Select your shipping region or listed currency, enter the eligible order subtotal and compare the listed discounts. On the GitHub Pages version, the calculator selects the largest qualifying listed discount, estimates your subtotal after the coupon and shows the next spending threshold. On GitBook, use the tables below or open the [interactive coupon finder](https://aliexpresspromocodes.github.io/aliexpress-promo-codes/#coupon-calculator). No live redemption check is performed.
+Select your country and enter your order amount to find the best discount.
 
-
-**Example:** A qualifying $420 USA order can save $58, leaving $362 before any other charges. A C$300 Canada order can save C$33, leaving C$267. Use only one code per order.
-
-![AliExpress December 2026 coupon tiers for Global, Europe and USA, including first-order USA discounts](https://image.noelshack.com/fichiers/2026/51/1/1797263004-aliexpress-promo-codes-global-europe-usa-december-2026-1920.png)
-
-Each table row contains two alternative codes for the same discount. If one fails, try the other. Listed offers are subject to shipping-country eligibility, qualifying subtotal, product restrictions and redemption limits.
+Use one code per order. If one doesn't work, try the other.
 
 <a id="december-monthly"></a>
 <a id="current-sale"></a>
 
 ## AliExpress December 2026 Coupon Codes
-
-The tables below are available on both GitHub Pages and GitBook, including without JavaScript. Local-currency amounts are the supplied rounded figures, not live exchange-rate conversions.
 
 <a id="global-promo-codes"></a>
 
@@ -58,7 +51,7 @@ The tables below are available on both GitHub Pages and GitBook, including witho
 
 ### Global December Monthly Promo Codes
 
-**Current coupon listing:** December 16, 2026 to December 31, 2026.
+**Coupon dates:** December 16, 2026 to December 31, 2026.
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -88,7 +81,7 @@ The tables below are available on both GitHub Pages and GitBook, including witho
 
 ### USA December Monthly Promo Codes
 
-**Current coupon listing:** December 16, 2026 to December 31, 2026.
+**Coupon dates:** December 16, 2026 to December 31, 2026.
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -100,14 +93,12 @@ The tables below are available on both GitHub Pages and GitBook, including witho
 | **$40 off orders $300+** | `IFPR3ECK` or `IFPWQDBZ` |
 | **$58 off orders $420+** | `IFPUKIQR` or `IFPSP0KU` |
 
-The USA is not in the Global eligibility list supplied above. Use USA-specific coupons unless AliExpress explicitly confirms a Global offer is eligible for your order.
-
 <a id="usa-first-order"></a>
 <a id="usa-first-order-codes"></a>
 
 ### USA First Order Promo Codes
 
-**Current coupon listing:** December 16, 2026 to December 31, 2026.  
+**Coupon dates:** December 16, 2026 to December 31, 2026.  
 **Eligibility:** First AliExpress order with a US shipping address.  
 **Currency:** USD
 
@@ -130,7 +121,7 @@ The USA is not in the Global eligibility list supplied above. Use USA-specific c
 
 ### Europe December Monthly Promo Codes
 
-**Current coupon listing:** December 16, 2026 to December 31, 2026.
+**Coupon dates:** December 16, 2026 to December 31, 2026.
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -145,6 +136,8 @@ The USA is not in the Global eligibility list supplied above. Use USA-specific c
 | **€56 off orders €568+** | `IFPCFV1Y` or `IFPVQPVN` |
 | **€66 off orders €663+** | `IFPWGM6G` or `IFPHLZ1Y` |
 
+![AliExpress December 2026 coupon tiers for Global, Europe and USA, including first-order USA discounts](https://image.noelshack.com/fichiers/2026/51/1/1797263004-aliexpress-promo-codes-global-europe-usa-december-2026-1920.png)
+
 ---
 
 <a id="canada-promo-codes"></a>
@@ -158,7 +151,7 @@ The USA is not in the Global eligibility list supplied above. Use USA-specific c
 
 ### Canada December Monthly Promo Codes
 
-**Current coupon listing:** December 16, 2026 to December 31, 2026.
+**Coupon dates:** December 16, 2026 to December 31, 2026.
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -186,7 +179,7 @@ The USA is not in the Global eligibility list supplied above. Use USA-specific c
 
 ### Saudi Arabia December Monthly Promo Codes
 
-**Current coupon listing:** December 16, 2026 to December 31, 2026.
+**Coupon dates:** December 16, 2026 to December 31, 2026.
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -214,7 +207,7 @@ The USA is not in the Global eligibility list supplied above. Use USA-specific c
 
 ### Ukraine December Monthly Promo Codes
 
-**Current coupon listing:** December 16, 2026 to December 31, 2026.
+**Coupon dates:** December 16, 2026 to December 31, 2026.
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -242,7 +235,7 @@ The USA is not in the Global eligibility list supplied above. Use USA-specific c
 
 ### Poland December Monthly Promo Codes
 
-**Current coupon listing:** December 16, 2026 to December 31, 2026.
+**Coupon dates:** December 16, 2026 to December 31, 2026.
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -270,7 +263,7 @@ The USA is not in the Global eligibility list supplied above. Use USA-specific c
 
 ### UK December Monthly Promo Codes
 
-**Current coupon listing:** December 16, 2026 to December 31, 2026.
+**Coupon dates:** December 16, 2026 to December 31, 2026.
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -298,7 +291,7 @@ The USA is not in the Global eligibility list supplied above. Use USA-specific c
 
 ### Australia December Monthly Promo Codes
 
-**Current coupon listing:** December 16, 2026 to December 31, 2026.
+**Coupon dates:** December 16, 2026 to December 31, 2026.
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -326,7 +319,7 @@ The USA is not in the Global eligibility list supplied above. Use USA-specific c
 
 ### Switzerland December Monthly Promo Codes
 
-**Current coupon listing:** December 16, 2026 to December 31, 2026.
+**Coupon dates:** December 16, 2026 to December 31, 2026.
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -354,7 +347,7 @@ The USA is not in the Global eligibility list supplied above. Use USA-specific c
 
 ### UAE December Monthly Promo Codes
 
-**Current coupon listing:** December 16, 2026 to December 31, 2026.
+**Coupon dates:** December 16, 2026 to December 31, 2026.
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -382,7 +375,7 @@ The USA is not in the Global eligibility list supplied above. Use USA-specific c
 
 ### Brazil December Monthly Promo Codes
 
-**Current coupon listing:** December 16, 2026 to December 31, 2026.
+**Coupon dates:** December 16, 2026 to December 31, 2026.
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -410,7 +403,7 @@ The USA is not in the Global eligibility list supplied above. Use USA-specific c
 
 ### Oman December Monthly Promo Codes
 
-**Current coupon listing:** December 16, 2026 to December 31, 2026.
+**Coupon dates:** December 16, 2026 to December 31, 2026.
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -438,7 +431,7 @@ The USA is not in the Global eligibility list supplied above. Use USA-specific c
 
 ### Kuwait December Monthly Promo Codes
 
-**Current coupon listing:** December 16, 2026 to December 31, 2026.
+**Coupon dates:** December 16, 2026 to December 31, 2026.
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -466,7 +459,7 @@ The USA is not in the Global eligibility list supplied above. Use USA-specific c
 
 ### Mexico December Monthly Promo Codes
 
-**Current coupon listing:** December 16, 2026 to December 31, 2026.
+**Coupon dates:** December 16, 2026 to December 31, 2026.
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -494,7 +487,7 @@ The USA is not in the Global eligibility list supplied above. Use USA-specific c
 
 ### Qatar December Monthly Promo Codes
 
-**Current coupon listing:** December 16, 2026 to December 31, 2026.
+**Coupon dates:** December 16, 2026 to December 31, 2026.
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -522,7 +515,7 @@ The USA is not in the Global eligibility list supplied above. Use USA-specific c
 
 ### Bahrain December Monthly Promo Codes
 
-**Current coupon listing:** December 16, 2026 to December 31, 2026.
+**Coupon dates:** December 16, 2026 to December 31, 2026.
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -550,7 +543,7 @@ The USA is not in the Global eligibility list supplied above. Use USA-specific c
 
 ### Chile December Monthly Promo Codes
 
-**Current coupon listing:** December 16, 2026 to December 31, 2026.
+**Coupon dates:** December 16, 2026 to December 31, 2026.
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -578,7 +571,7 @@ The USA is not in the Global eligibility list supplied above. Use USA-specific c
 
 ### Hungary December Monthly Promo Codes
 
-**Current coupon listing:** December 16, 2026 to December 31, 2026.
+**Coupon dates:** December 16, 2026 to December 31, 2026.
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -606,7 +599,7 @@ The USA is not in the Global eligibility list supplied above. Use USA-specific c
 
 ### Czech Republic December Monthly Promo Codes
 
-**Current coupon listing:** December 16, 2026 to December 31, 2026.
+**Coupon dates:** December 16, 2026 to December 31, 2026.
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -634,7 +627,7 @@ The USA is not in the Global eligibility list supplied above. Use USA-specific c
 
 ### Japan December Monthly Promo Codes
 
-**Current coupon listing:** December 16, 2026 to December 31, 2026.
+**Coupon dates:** December 16, 2026 to December 31, 2026.
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -662,7 +655,7 @@ The USA is not in the Global eligibility list supplied above. Use USA-specific c
 
 ### Sweden December Monthly Promo Codes
 
-**Current coupon listing:** December 16, 2026 to December 31, 2026.
+**Coupon dates:** December 16, 2026 to December 31, 2026.
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -685,8 +678,8 @@ The USA is not in the Global eligibility list supplied above. Use USA-specific c
 
 | Promotion | Dates | Status on December 16 |
 | --- | --- | --- |
-| [December monthly promo codes](#global-december-monthly-promo-codes) | December 16, 2026 to December 31, 2026 | Current listing; not live tested |
-| [USA first-order coupons](#usa-first-order-promo-codes) | December 16, 2026 to December 31, 2026 | Current listing; not live tested |
+| [December monthly promo codes](#global-december-monthly-promo-codes) | December 16, 2026 to December 31, 2026 | Listed offers |
+| [USA first-order coupons](#usa-first-order-promo-codes) | December 16, 2026 to December 31, 2026 | Listed offers |
 | [Gift Season / Christmas Sale](#gift-season) | December 7, 2026 to December 14, 2026 | Ended |
 
 The promotional calendar also lists Snowfall Offers, Sunshine Savings, Los Reyes Magos, Brand Day and Payday. No separate coupon list or verified availability is supplied for these promotions yet.
@@ -849,7 +842,7 @@ The November Black Friday / Cyber Monday campaign ended December 4, 2026. These 
 
 ### When do AliExpress December 2026 promo codes expire?
 
-The monthly campaign schedule is December 3, 2026 to January 1, 2027 (January 1 cutoff in Eastern Time). The current coupon listing covers December 16 to December 31, 2026. USA first-order offers are also listed through December 31. Exact offer cutoffs and redemption limits may differ; check the individual promotion at checkout.
+The monthly campaign schedule is December 3, 2026 to January 1, 2027 (Eastern Time). The current coupon listing covers December 16, 2026 to December 31, 2026, including USA first-order offers. December 16 is the listing update date, not a confirmed new campaign launch. Exact expiration times and availability may vary; check at checkout.
 
 <a id="biggest-december-discounts"></a>
 <a id="biggest-aliexpress-discounts"></a>
@@ -944,7 +937,7 @@ The [USA first-order offers](#usa-first-order-promo-codes) provide $3 off $10+, 
 
 1. Set your shipping country and preferred currency.
 2. Add eligible products to your cart and check the qualifying subtotal.
-3. Enter your subtotal in the [coupon calculator](#coupon-calculator) or select the matching tier in your regional table.
+3. Select the matching tier in your regional table or use the [coupon calculator](https://aliexpresspromocodes.github.io/aliexpress-promo-codes/#coupon-calculator).
 4. Copy one code and paste it into the checkout promo code field.
 5. Confirm the actual discount before completing payment.
 
