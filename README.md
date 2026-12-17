@@ -55,9 +55,17 @@ Use one code per order. If one doesn't work, try another code from the same disc
 
 **Coupon dates:** December 17, 2026 to December 31, 2026.
 
+**New-user offer (select items only):**
+
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
-| **$6 off orders $29+ (new users) / $2 off orders $29+ (existing users)** | `IFPIUQ9N` or `IFPWNDOU` |
+| **$6 off orders $29+** | `IFPIUQ9N` or `IFPWNDOU` |
+
+**Monthly offers for existing users:**
+
+| Discount & minimum order | Alternative promo codes |
+| --- | --- |
+| **$2 off orders $29+** | `IFPIUQ9N` or `IFPWNDOU` |
 | **$6 off orders $59+** | `IFPELVYA` or `IFPBGBYS` |
 | **$9 off orders $89+** | `IFPU55KF` or `IFPAUGNJ` |
 | **$16 off orders $149+** | `IFPZFMCK` or `IFP8R3HT` |
@@ -68,7 +76,7 @@ Use one code per order. If one doesn't work, try another code from the same disc
 | **$60 off orders $599+** | `IFPULEKU` or `IFPUYROK` |
 | **$70 off orders $699+** | `IFPPEEUS` or `IFPEC5JX` |
 
-**Monthly coupon pages:** [AliExpress coupon page 1](https://s.click.aliexpress.com/e/_EIDs14i) · [AliExpress coupon page 2](https://s.click.aliexpress.com/e/_EuS1Mse). See local-currency tables below.
+💱 **Shopping in another currency?** Open Monthly Codes [**Link 1**](https://s.click.aliexpress.com/e/_Ex31EVU) or [**Link 2**](https://s.click.aliexpress.com/e/_EQLmnSi) with your local currency selected to see the coupon thresholds for your country.
 
 ---
 
@@ -130,9 +138,17 @@ Use one code per order. If one doesn't work, try another code from the same disc
 
 **Availability:** Currently unavailable. The listed thresholds are for reference only until codes return.
 
+**New-user offer (select items only):**
+
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
-| **€5 off orders €28+ (new users) / €1 off orders €28+ (existing users)** | `IFPIUQ9N` or `IFPWNDOU` |
+| **€5 off orders €28+** | `IFPIUQ9N` or `IFPWNDOU` |
+
+**Monthly offers for existing users:**
+
+| Discount & minimum order | Alternative promo codes |
+| --- | --- |
+| **€1 off orders €28+** | `IFPIUQ9N` or `IFPWNDOU` |
 | **€5 off orders €57+** | `IFPELVYA` or `IFPBGBYS` |
 | **€8 off orders €86+** | `IFPU55KF` or `IFPAUGNJ` |
 | **€15 off orders €143+** | `IFPZFMCK` or `IFP8R3HT` |
@@ -160,9 +176,17 @@ Use one code per order. If one doesn't work, try another code from the same disc
 
 **Coupon dates:** December 17, 2026 to December 31, 2026.
 
+**New-user offer (select items only):**
+
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
-| **C$8 off orders C$43+ (new users) / C$2 off orders C$43+ (existing users)** | `IFPIUQ9N` or `IFPWNDOU` |
+| **C$8 off orders C$43+** | `IFPIUQ9N` or `IFPWNDOU` |
+
+**Monthly offers for existing users:**
+
+| Discount & minimum order | Alternative promo codes |
+| --- | --- |
+| **C$2 off orders C$43+** | `IFPIUQ9N` or `IFPWNDOU` |
 | **C$8 off orders C$88+** | `IFPELVYA` or `IFPBGBYS` |
 | **C$13 off orders C$132+** | `IFPU55KF` or `IFPAUGNJ` |
 | **C$23 off orders C$221+** | `IFPZFMCK` or `IFP8R3HT` |
@@ -188,9 +212,17 @@ Use one code per order. If one doesn't work, try another code from the same disc
 
 **Coupon dates:** December 17, 2026 to December 31, 2026.
 
+**New-user offer (select items only):**
+
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
-| **SAR23 off orders SAR112+ (new users) / SAR7 off orders SAR112+ (existing users)** | `IFPIUQ9N` or `IFPWNDOU` |
+| **SAR23 off orders SAR112+** | `IFPIUQ9N` or `IFPWNDOU` |
+
+**Monthly offers for existing users:**
+
+| Discount & minimum order | Alternative promo codes |
+| --- | --- |
+| **SAR7 off orders SAR112+** | `IFPIUQ9N` or `IFPWNDOU` |
 | **SAR23 off orders SAR228+** | `IFPELVYA` or `IFPBGBYS` |
 | **SAR34 off orders SAR343+** | `IFPU55KF` or `IFPAUGNJ` |
 | **SAR61 off orders SAR575+** | `IFPZFMCK` or `IFP8R3HT` |
@@ -216,9 +248,17 @@ Use one code per order. If one doesn't work, try another code from the same disc
 
 **Coupon dates:** December 17, 2026 to December 31, 2026.
 
+**New-user offer (select items only):**
+
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
-| **грн.299 off orders грн.1,448+ (new users) / грн.99 off orders грн.1,448+ (existing users)** | `IFPIUQ9N` or `IFPWNDOU` |
+| **грн.299 off orders грн.1,448+** | `IFPIUQ9N` or `IFPWNDOU` |
+
+**Monthly offers for existing users:**
+
+| Discount & minimum order | Alternative promo codes |
+| --- | --- |
+| **грн.99 off orders грн.1,448+** | `IFPIUQ9N` or `IFPWNDOU` |
 | **грн.299 off orders грн.2,946+** | `IFPELVYA` or `IFPBGBYS` |
 | **грн.449 off orders грн.4,444+** | `IFPU55KF` or `IFPAUGNJ` |
 | **грн.798 off orders грн.7,440+** | `IFPZFMCK` or `IFP8R3HT` |
@@ -244,9 +284,17 @@ Use one code per order. If one doesn't work, try another code from the same disc
 
 **Coupon dates:** December 17, 2026 to December 31, 2026.
 
+**New-user offer (select items only):**
+
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
-| **25 zł off orders 125 zł+ (new users) / 8 zł off orders 125 zł+ (existing users)** | `IFPIUQ9N` or `IFPWNDOU` |
+| **25 zł off orders 125 zł+** | `IFPIUQ9N` or `IFPWNDOU` |
+
+**Monthly offers for existing users:**
+
+| Discount & minimum order | Alternative promo codes |
+| --- | --- |
+| **8 zł off orders 125 zł+** | `IFPIUQ9N` or `IFPWNDOU` |
 | **25 zł off orders 254 zł+** | `IFPELVYA` or `IFPBGBYS` |
 | **38 zł off orders 383 zł+** | `IFPU55KF` or `IFPAUGNJ` |
 | **68 zł off orders 641 zł+** | `IFPZFMCK` or `IFP8R3HT` |
@@ -272,9 +320,17 @@ Use one code per order. If one doesn't work, try another code from the same disc
 
 **Coupon dates:** December 17, 2026 to December 31, 2026.
 
+**New-user offer (select items only):**
+
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
-| **£4 off orders £24+ (new users) / £1 off orders £24+ (existing users)** | `IFPIUQ9N` or `IFPWNDOU` |
+| **£4 off orders £24+** | `IFPIUQ9N` or `IFPWNDOU` |
+
+**Monthly offers for existing users:**
+
+| Discount & minimum order | Alternative promo codes |
+| --- | --- |
+| **£1 off orders £24+** | `IFPIUQ9N` or `IFPWNDOU` |
 | **£4 off orders £48+** | `IFPELVYA` or `IFPBGBYS` |
 | **£7 off orders £72+** | `IFPU55KF` or `IFPAUGNJ` |
 | **£12 off orders £121+** | `IFPZFMCK` or `IFP8R3HT` |
@@ -300,9 +356,17 @@ Use one code per order. If one doesn't work, try another code from the same disc
 
 **Coupon dates:** December 17, 2026 to December 31, 2026.
 
+**New-user offer (select items only):**
+
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
-| **AU$9 off orders AU$46+ (new users) / AU$3 off orders AU$46+ (existing users)** | `IFPIUQ9N` or `IFPWNDOU` |
+| **AU$9 off orders AU$46+** | `IFPIUQ9N` or `IFPWNDOU` |
+
+**Monthly offers for existing users:**
+
+| Discount & minimum order | Alternative promo codes |
+| --- | --- |
+| **AU$3 off orders AU$46+** | `IFPIUQ9N` or `IFPWNDOU` |
 | **AU$9 off orders AU$94+** | `IFPELVYA` or `IFPBGBYS` |
 | **AU$14 off orders AU$141+** | `IFPU55KF` or `IFPAUGNJ` |
 | **AU$25 off orders AU$237+** | `IFPZFMCK` or `IFP8R3HT` |
@@ -328,9 +392,17 @@ Use one code per order. If one doesn't work, try another code from the same disc
 
 **Coupon dates:** December 17, 2026 to December 31, 2026.
 
+**New-user offer (select items only):**
+
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
-| **CHF 5 off orders CHF 26+ (new users) / CHF 1 off orders CHF 26+ (existing users)** | `IFPIUQ9N` or `IFPWNDOU` |
+| **CHF 5 off orders CHF 26+** | `IFPIUQ9N` or `IFPWNDOU` |
+
+**Monthly offers for existing users:**
+
+| Discount & minimum order | Alternative promo codes |
+| --- | --- |
+| **CHF 1 off orders CHF 26+** | `IFPIUQ9N` or `IFPWNDOU` |
 | **CHF 5 off orders CHF 53+** | `IFPELVYA` or `IFPBGBYS` |
 | **CHF 8 off orders CHF 80+** | `IFPU55KF` or `IFPAUGNJ` |
 | **CHF 14 off orders CHF 133+** | `IFPZFMCK` or `IFP8R3HT` |
@@ -356,9 +428,17 @@ Use one code per order. If one doesn't work, try another code from the same disc
 
 **Coupon dates:** December 17, 2026 to December 31, 2026.
 
+**New-user offer (select items only):**
+
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
-| **AED22 off orders AED110+ (new users) / AED7 off orders AED110+ (existing users)** | `IFPIUQ9N` or `IFPWNDOU` |
+| **AED22 off orders AED110+** | `IFPIUQ9N` or `IFPWNDOU` |
+
+**Monthly offers for existing users:**
+
+| Discount & minimum order | Alternative promo codes |
+| --- | --- |
+| **AED7 off orders AED110+** | `IFPIUQ9N` or `IFPWNDOU` |
 | **AED22 off orders AED224+** | `IFPELVYA` or `IFPBGBYS` |
 | **AED34 off orders AED337+** | `IFPU55KF` or `IFPAUGNJ` |
 | **AED60 off orders AED564+** | `IFPZFMCK` or `IFP8R3HT` |
@@ -384,9 +464,17 @@ Use one code per order. If one doesn't work, try another code from the same disc
 
 **Coupon dates:** December 17, 2026 to December 31, 2026.
 
+**New-user offer (select items only):**
+
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
-| **R$37 off orders R$180+ (new users) / R$12 off orders R$180+ (existing users)** | `IFPIUQ9N` or `IFPWNDOU` |
+| **R$37 off orders R$180+** | `IFPIUQ9N` or `IFPWNDOU` |
+
+**Monthly offers for existing users:**
+
+| Discount & minimum order | Alternative promo codes |
+| --- | --- |
+| **R$12 off orders R$180+** | `IFPIUQ9N` or `IFPWNDOU` |
 | **R$37 off orders R$366+** | `IFPELVYA` or `IFPBGBYS` |
 | **R$55 off orders R$552+** | `IFPU55KF` or `IFPAUGNJ` |
 | **R$99 off orders R$923+** | `IFPZFMCK` or `IFP8R3HT` |
@@ -412,9 +500,17 @@ Use one code per order. If one doesn't work, try another code from the same disc
 
 **Coupon dates:** December 17, 2026 to December 31, 2026.
 
+**New-user offer (select items only):**
+
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
-| **OMR2 off orders OMR12+ (new users) / OMR0.8 off orders OMR12+ (existing users)** | `IFPIUQ9N` or `IFPWNDOU` |
+| **OMR2 off orders OMR12+** | `IFPIUQ9N` or `IFPWNDOU` |
+
+**Monthly offers for existing users:**
+
+| Discount & minimum order | Alternative promo codes |
+| --- | --- |
+| **OMR0.8 off orders OMR12+** | `IFPIUQ9N` or `IFPWNDOU` |
 | **OMR2 off orders OMR24+** | `IFPELVYA` or `IFPBGBYS` |
 | **OMR3 off orders OMR36+** | `IFPU55KF` or `IFPAUGNJ` |
 | **OMR6 off orders OMR60+** | `IFPZFMCK` or `IFP8R3HT` |
@@ -440,9 +536,17 @@ Use one code per order. If one doesn't work, try another code from the same disc
 
 **Coupon dates:** December 17, 2026 to December 31, 2026.
 
+**New-user offer (select items only):**
+
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
-| **KWD1 off orders KWD10+ (new users) / KWD0.65 off orders KWD10+ (existing users)** | `IFPIUQ9N` or `IFPWNDOU` |
+| **KWD1 off orders KWD10+** | `IFPIUQ9N` or `IFPWNDOU` |
+
+**Monthly offers for existing users:**
+
+| Discount & minimum order | Alternative promo codes |
+| --- | --- |
+| **KWD0.65 off orders KWD10+** | `IFPIUQ9N` or `IFPWNDOU` |
 | **KWD1 off orders KWD20+** | `IFPELVYA` or `IFPBGBYS` |
 | **KWD2 off orders KWD29+** | `IFPU55KF` or `IFPAUGNJ` |
 | **KWD5 off orders KWD49+** | `IFPZFMCK` or `IFP8R3HT` |
@@ -468,9 +572,17 @@ Use one code per order. If one doesn't work, try another code from the same disc
 
 **Coupon dates:** December 17, 2026 to December 31, 2026.
 
+**New-user offer (select items only):**
+
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
-| **MX$122 off orders MX$591+ (new users) / MX$40 off orders MX$591+ (existing users)** | `IFPIUQ9N` or `IFPWNDOU` |
+| **MX$122 off orders MX$591+** | `IFPIUQ9N` or `IFPWNDOU` |
+
+**Monthly offers for existing users:**
+
+| Discount & minimum order | Alternative promo codes |
+| --- | --- |
+| **MX$40 off orders MX$591+** | `IFPIUQ9N` or `IFPWNDOU` |
 | **MX$122 off orders MX$1,202+** | `IFPELVYA` or `IFPBGBYS` |
 | **MX$183 off orders MX$1,813+** | `IFPU55KF` or `IFPAUGNJ` |
 | **MX$325 off orders MX$3,035+** | `IFPZFMCK` or `IFP8R3HT` |
@@ -496,9 +608,17 @@ Use one code per order. If one doesn't work, try another code from the same disc
 
 **Coupon dates:** December 17, 2026 to December 31, 2026.
 
+**New-user offer (select items only):**
+
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
-| **QAR22 off orders QAR110+ (new users) / QAR7 off orders QAR110+ (existing users)** | `IFPIUQ9N` or `IFPWNDOU` |
+| **QAR22 off orders QAR110+** | `IFPIUQ9N` or `IFPWNDOU` |
+
+**Monthly offers for existing users:**
+
+| Discount & minimum order | Alternative promo codes |
+| --- | --- |
+| **QAR7 off orders QAR110+** | `IFPIUQ9N` or `IFPWNDOU` |
 | **QAR22 off orders QAR223+** | `IFPELVYA` or `IFPBGBYS` |
 | **QAR33 off orders QAR336+** | `IFPU55KF` or `IFPAUGNJ` |
 | **QAR60 off orders QAR563+** | `IFPZFMCK` or `IFP8R3HT` |
@@ -524,9 +644,17 @@ Use one code per order. If one doesn't work, try another code from the same disc
 
 **Coupon dates:** December 17, 2026 to December 31, 2026.
 
+**New-user offer (select items only):**
+
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
-| **BHD2 off orders BHD12+ (new users) / BHD0.78 off orders BHD12+ (existing users)** | `IFPIUQ9N` or `IFPWNDOU` |
+| **BHD2 off orders BHD12+** | `IFPIUQ9N` or `IFPWNDOU` |
+
+**Monthly offers for existing users:**
+
+| Discount & minimum order | Alternative promo codes |
+| --- | --- |
+| **BHD0.78 off orders BHD12+** | `IFPIUQ9N` or `IFPWNDOU` |
 | **BHD2 off orders BHD24+** | `IFPELVYA` or `IFPBGBYS` |
 | **BHD3 off orders BHD35+** | `IFPU55KF` or `IFPAUGNJ` |
 | **BHD6 off orders BHD59+** | `IFPZFMCK` or `IFP8R3HT` |
@@ -552,9 +680,17 @@ Use one code per order. If one doesn't work, try another code from the same disc
 
 **Coupon dates:** December 17, 2026 to December 31, 2026.
 
+**New-user offer (select items only):**
+
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
-| **CLP$6,276 off orders CLP$30,333+ (new users) / CLP$2,092 off orders CLP$30,333+ (existing users)** | `IFPIUQ9N` or `IFPWNDOU` |
+| **CLP$6,276 off orders CLP$30,333+** | `IFPIUQ9N` or `IFPWNDOU` |
+
+**Monthly offers for existing users:**
+
+| Discount & minimum order | Alternative promo codes |
+| --- | --- |
+| **CLP$2,092 off orders CLP$30,333+** | `IFPIUQ9N` or `IFPWNDOU` |
 | **CLP$6,276 off orders CLP$61,712+** | `IFPELVYA` or `IFPBGBYS` |
 | **CLP$9,414 off orders CLP$93,092+** | `IFPU55KF` or `IFPAUGNJ` |
 | **CLP$16,736 off orders CLP$155,850+** | `IFPZFMCK` or `IFP8R3HT` |
@@ -580,9 +716,17 @@ Use one code per order. If one doesn't work, try another code from the same disc
 
 **Coupon dates:** December 17, 2026 to December 31, 2026.
 
+**New-user offer (select items only):**
+
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
-| **HUF2,118 off orders HUF10,241+ (new users) / HUF706 off orders HUF10,241+ (existing users)** | `IFPIUQ9N` or `IFPWNDOU` |
+| **HUF2,118 off orders HUF10,241+** | `IFPIUQ9N` or `IFPWNDOU` |
+
+**Monthly offers for existing users:**
+
+| Discount & minimum order | Alternative promo codes |
+| --- | --- |
+| **HUF706 off orders HUF10,241+** | `IFPIUQ9N` or `IFPWNDOU` |
 | **HUF2,118 off orders HUF20,834+** | `IFPELVYA` or `IFPBGBYS` |
 | **HUF3,178 off orders HUF31,428+** | `IFPU55KF` or `IFPAUGNJ` |
 | **HUF5,649 off orders HUF52,615+** | `IFPZFMCK` or `IFP8R3HT` |
@@ -608,9 +752,17 @@ Use one code per order. If one doesn't work, try another code from the same disc
 
 **Coupon dates:** December 17, 2026 to December 31, 2026.
 
+**New-user offer (select items only):**
+
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
-| **CZK141 off orders CZK682+ (new users) / CZK47 off orders CZK682+ (existing users)** | `IFPIUQ9N` or `IFPWNDOU` |
+| **CZK141 off orders CZK682+** | `IFPIUQ9N` or `IFPWNDOU` |
+
+**Monthly offers for existing users:**
+
+| Discount & minimum order | Alternative promo codes |
+| --- | --- |
+| **CZK47 off orders CZK682+** | `IFPIUQ9N` or `IFPWNDOU` |
 | **CZK141 off orders CZK1,387+** | `IFPELVYA` or `IFPBGBYS` |
 | **CZK211 off orders CZK2,092+** | `IFPU55KF` or `IFPAUGNJ` |
 | **CZK376 off orders CZK3,502+** | `IFPZFMCK` or `IFP8R3HT` |
@@ -636,9 +788,17 @@ Use one code per order. If one doesn't work, try another code from the same disc
 
 **Coupon dates:** December 17, 2026 to December 31, 2026.
 
+**New-user offer (select items only):**
+
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
-| **990円 off orders 4,790円+ (new users) / 330円 off orders 4,790円+ (existing users)** | `IFPIUQ9N` or `IFPWNDOU` |
+| **990円 off orders 4,790円+** | `IFPIUQ9N` or `IFPWNDOU` |
+
+**Monthly offers for existing users:**
+
+| Discount & minimum order | Alternative promo codes |
+| --- | --- |
+| **330円 off orders 4,790円+** | `IFPIUQ9N` or `IFPWNDOU` |
 | **991円 off orders 9,745円+** | `IFPELVYA` or `IFPBGBYS` |
 | **1,487円 off orders 14,700円+** | `IFPU55KF` or `IFPAUGNJ` |
 | **2,643円 off orders 24,610円+** | `IFPZFMCK` or `IFP8R3HT` |
@@ -664,9 +824,17 @@ Use one code per order. If one doesn't work, try another code from the same disc
 
 **Coupon dates:** December 17, 2026 to December 31, 2026.
 
+**New-user offer (select items only):**
+
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
-| **65 kr off orders 317 kr+ (new users) / 21 kr off orders 317 kr+ (existing users)** | `IFPIUQ9N` or `IFPWNDOU` |
+| **65 kr off orders 317 kr+** | `IFPIUQ9N` or `IFPWNDOU` |
+
+**Monthly offers for existing users:**
+
+| Discount & minimum order | Alternative promo codes |
+| --- | --- |
+| **21 kr off orders 317 kr+** | `IFPIUQ9N` or `IFPWNDOU` |
 | **65 kr off orders 645 kr+** | `IFPELVYA` or `IFPBGBYS` |
 | **98 kr off orders 973 kr+** | `IFPU55KF` or `IFPAUGNJ` |
 | **174 kr off orders 1,629 kr+** | `IFPZFMCK` or `IFP8R3HT` |
@@ -894,7 +1062,7 @@ The USA is not included in the supplied Global eligibility list. Start with USA-
 
 ### What are the AliExpress Global promo codes for December 2026?
 
-The [Global table](#global-december-monthly-promo-codes) lists ten tiers for supported destinations, including $6 off $29+ for new users or $2 off $29+ for existing users on select items, and regular discounts up to $70 off $699+. New global codes expire 12 hours after first use.
+The [Global table](#global-december-monthly-promo-codes) lists ten regular tiers and a separate new-user offer for supported destinations, including $6 off $29+ for new users or $2 off $29+ for existing users on select items, and regular discounts up to $70 off $699+. New global codes expire 12 hours after first use.
 
 <a id="where-can-i-find-an-aliexpress-coupon-for-europe"></a>
 
