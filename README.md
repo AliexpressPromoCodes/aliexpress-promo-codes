@@ -16,7 +16,7 @@ image: "https://image.noelshack.com/fichiers/2026/51/6/1797637434-aliexpress-pro
 
 # AliExpress Promo Codes December 2026 - Up to $70 Off
 
-**Last updated:** December 18, 2026
+**Last updated:** December 19, 2026
 
 Find the latest AliExpress promo codes, discount codes and monthly coupons for eligible new and existing users. Save up to **$70 globally, $58 in the USA and C$103 in Canada**. New US customers can save up to **$12 on their first order**.
 
