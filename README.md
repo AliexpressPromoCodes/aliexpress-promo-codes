@@ -1,11 +1,12 @@
 ---
 layout: coupon-home
 title: "AliExpress Promo Codes December 2026 - Up to $70 Off"
-description: "Find AliExpress December 2026 promo codes for 22 regional and currency sections. Save up to $70 globally, $58 in the USA and C$103 in Canada. Compare coupons by order value."
+description: "Find AliExpress promo codes and coupons for December 2026. Save up to $70 globally, $58 in the USA and C$103 in Canada. Compare 16 regional coupon lists."
 permalink: /
-last_modified_at: 2026-12-17
+canonical_url: "https://aliexpresspromocodes.github.io/aliexpress-promo-codes/"
+last_modified_at: 2026-12-18
 lang: en-US
-image: "https://image.noelshack.com/fichiers/2026/51/4/1797528010-aliexpress-promo-codes-global-usa-canada-december-17-2026.jpg"
+image: "https://image.noelshack.com/fichiers/2026/51/6/1797637434-aliexpress-promo-codes-december-2026.jpg"
 ---
 
 <a id="aliexpress-promo-codes-december-2026"></a>
@@ -15,27 +16,29 @@ image: "https://image.noelshack.com/fichiers/2026/51/4/1797528010-aliexpress-pro
 
 # AliExpress Promo Codes December 2026 - Up to $70 Off
 
-**Last updated:** December 17, 2026
+**Last updated:** December 18, 2026
 
-Save up to **$70 globally, $58 in the USA and C$103 in Canada**. New US customers can save up to **$12 on their first order**.
+Find the latest AliExpress promo codes, discount codes and monthly coupons for eligible new and existing users. Save up to **$70 globally, $58 in the USA and C$103 in Canada**. New US customers can save up to **$12 on their first order**.
 
-**Coupon dates:** December 17, 2026 to December 31, 2026.
+**Coupon dates:** December 19, 2026 to December 31, 2026.
 
-**December 17 update:** Previous global codes have been replaced. European codes are currently unavailable; USA codes remain unchanged. New global codes expire 12 hours after first use. Eligible new users get $6 off $29+, while existing users get $2 off $29+ on select items.
+**December 19 coupon update:** Global and local-currency offers have updated minimum order amounts. The USA coupon tiers remain unchanged. Monthly coupons are currently unavailable in most European markets; the United Kingdom and Ukraine have separate offers listed below. New global codes expire 12 hours after first use. The special offer gives eligible new users $6 off $29+ or existing users $2 off $29+ on select items.
 
 *Disclosure: We may earn a commission through affiliate links.*
 
 [Find my best coupon](#find-the-best-aliexpress-coupon-for-your-order) · [USA first-order codes](#usa-first-order-promo-codes) · [Sale calendar](#aliexpress-december-2026-sale-calendar) · [Biggest discounts](#biggest-aliexpress-discounts-december-2026) · [How to use codes](#how-to-use-aliexpress-promo-codes) · [FAQ](#aliexpress-promo-codes-faq)
 
-**Jump to your region:** [Global](#aliexpress-global-promo-codes) · [USA](#aliexpress-usa-promo-codes) · [Europe](#aliexpress-europe-promo-codes) · [Canada](#aliexpress-canada-promo-codes) · [Saudi Arabia](#aliexpress-saudi-arabia-promo-codes) · [Ukraine](#aliexpress-ukraine-promo-codes) · [Poland](#aliexpress-poland-promo-codes) · [UK](#aliexpress-uk-promo-codes) · [Australia](#aliexpress-australia-promo-codes) · [Switzerland](#aliexpress-switzerland-promo-codes) · [UAE](#aliexpress-uae-promo-codes) · [Brazil](#aliexpress-brazil-promo-codes) · [Oman](#aliexpress-oman-promo-codes) · [Kuwait](#aliexpress-kuwait-promo-codes) · [Mexico](#aliexpress-mexico-promo-codes) · [Qatar](#aliexpress-qatar-promo-codes) · [Bahrain](#aliexpress-bahrain-promo-codes) · [Chile](#aliexpress-chile-promo-codes) · [Hungary](#aliexpress-hungary-promo-codes) · [Czech Republic](#aliexpress-czech-republic-promo-codes) · [Japan](#aliexpress-japan-promo-codes) · [Sweden](#aliexpress-sweden-promo-codes)
+**Jump to your region:** [Global](#aliexpress-global-promo-codes) · [USA](#aliexpress-usa-promo-codes) · [Canada](#aliexpress-canada-promo-codes) · [Saudi Arabia](#aliexpress-saudi-arabia-promo-codes) · [UK](#aliexpress-uk-promo-codes) · [Ukraine](#aliexpress-ukraine-promo-codes) · [Australia](#aliexpress-australia-promo-codes) · [UAE](#aliexpress-uae-promo-codes) · [Oman](#aliexpress-oman-promo-codes) · [Kuwait](#aliexpress-kuwait-promo-codes) · [Qatar](#aliexpress-qatar-promo-codes) · [Bahrain](#aliexpress-bahrain-promo-codes) · [Brazil](#aliexpress-brazil-promo-codes) · [Mexico](#aliexpress-mexico-promo-codes) · [Chile](#aliexpress-chile-promo-codes) · [Japan](#aliexpress-japan-promo-codes)
+
+For coupon documentation and guidance, see our [AliExpress promo code documentation on GitBook](https://aliexpress-promo-codes.gitbook.io/aliexpress-promo-codes-docs). Use this page for the current regional coupon tables, copy buttons and order-value calculator.
 
 <a id="coupon-calculator"></a>
 
 ## Find the Best AliExpress Coupon for Your Order
 
-Select your country and enter your order amount to find the best discount.
+Select your region or currency and enter your eligible order subtotal to find the best listed monthly discount. USA first-order discounts can be selected separately. For other regions, compare the dedicated new-user table if you are a first-time shopper.
 
-Use one code per order. If one doesn't work, try another code from the same discount tier.
+Use one code per order. If one doesn't work, try the other code from the same discount tier.
 
 <a id="december-monthly"></a>
 <a id="current-sale"></a>
@@ -49,11 +52,9 @@ Use one code per order. If one doesn't work, try another code from the same disc
 **Currency:** USD  
 **Eligible markets:** United Arab Emirates, Kuwait, Qatar, Bahrain, Oman, Peru, Colombia, Costa Rica, Argentina, El Salvador, Bolivia, Puerto Rico, Martinique, Malaysia, New Zealand, Sri Lanka, Vietnam, Hong Kong, Philippines, Ghana, Kenya.
 
-<a id="december-monthly-global"></a>
+**Coupon dates:** December 19, 2026 to December 31, 2026.
 
-### Global December Monthly Promo Codes
-
-**Coupon dates:** December 17, 2026 to December 31, 2026.
+### Global New User Promo Codes
 
 **New-user offer (select items only):**
 
@@ -61,7 +62,11 @@ Use one code per order. If one doesn't work, try another code from the same disc
 | --- | --- |
 | **$6 off orders $29+** | `IFPIUQ9N` or `IFPWNDOU` |
 
-**Monthly offers for existing users:**
+<a id="december-monthly-global"></a>
+
+### Global December Monthly Promo Codes
+
+**Monthly offers for eligible existing users:**
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -76,7 +81,7 @@ Use one code per order. If one doesn't work, try another code from the same disc
 | **$60 off orders $599+** | `IFPULEKU` or `IFPUYROK` |
 | **$70 off orders $699+** | `IFPPEEUS` or `IFPEC5JX` |
 
-💱 **Shopping in another currency?** Open Monthly Codes [**Link 1**](https://s.click.aliexpress.com/e/_Ex31EVU) or [**Link 2**](https://s.click.aliexpress.com/e/_EQLmnSi) with your local currency selected to see the coupon thresholds for your country.
+**Shopping in another currency?** Open Monthly Codes [**Link 1**](https://s.click.aliexpress.com/e/_Ex31EVU) or [**Link 2**](https://s.click.aliexpress.com/e/_EQLmnSi) with your local currency selected to see the coupon thresholds for your country.
 
 ---
 
@@ -87,79 +92,38 @@ Use one code per order. If one doesn't work, try another code from the same disc
 **Region:** United States of America  
 **Currency:** USD
 
-<a id="december-monthly-usa"></a>
-
-### USA December Monthly Promo Codes
-
-**Coupon dates:** December 16, 2026 to December 31, 2026.
-
-**Additional USA monthly codes (third code per tier):** December 3, 2026 to December 31, 2026 (Pacific Time).  
-**Additional promotion:** $1 in free credit for everyone and up to 14% off, subject to offer terms and availability.
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **$2 off orders $15+** | `IFPHA9LG` or `IFPLRL3T` or `IFPYIFFA` |
-| **$5 off orders $38+** | `IFP3CVAA` or `IFPPRQBB` or `IFPW2MJM` |
-| **$10 off orders $70+** | `IFPFDXDK` or `IFPQOYQY` or `IFP5H0LE` |
-| **$14 off orders $100+** | `IFP4S5O0` or `IFPSGCQN` or `IFPJNSQW` |
-| **$28 off orders $200+** | `IFPDEWEK` or `IFPFZJVR` or `IFPVFDCU` |
-| **$40 off orders $300+** | `IFPR3ECK` or `IFPWQDBZ` or `IFP5YQVP` |
-| **$58 off orders $420+** | `IFPUKIQR` or `IFPSP0KU` or `IFPNYRBK` |
+**Coupon dates:** December 19, 2026 to December 31, 2026.
 
 <a id="usa-first-order"></a>
 <a id="usa-first-order-codes"></a>
 
 ### USA First Order Promo Codes
 
-**Coupon dates:** December 16, 2026 to December 31, 2026.  
-**Eligibility:** First AliExpress order with a US shipping address.  
-**Currency:** USD
+**Eligibility:** First AliExpress order with a US shipping address.
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
-| **$3 off orders $10+** | `IFPNTMZD` or `IFP8H2NK` or `IFP5JHPQ` |
-| **$5 off orders $20+** | `IFPAH632` or `IFPMPORN` or `IFPUREHJ` |
-| **$12 off orders $80+** | `IFP6DHJU` or `IFPZB5X4` or `IFPAOY4Y` |
+| **$3 off orders $10+** | `IFPNTMZD` or `IFP8H2NK` |
+| **$5 off orders $20+** | `IFPAH632` or `IFPMPORN` |
+| **$12 off orders $80+** | `IFP6DHJU` or `IFPZB5X4` |
 
----
+<a id="december-monthly-usa"></a>
 
-<a id="europe-promo-codes"></a>
+### USA December Monthly Promo Codes
 
-## AliExpress Europe Promo Codes
-
-**Currency:** EUR  
-**Eligible European countries:** France, Germany, Ukraine, Spain, Netherlands, Lithuania, Belgium, Italy, Ireland, Greece, Norway, Bulgaria, Slovenia, Finland, Latvia, Croatia, Romania, Portugal, Hungary, Austria, Denmark, Estonia, Sweden, Bosnia and Herzegovina, Cyprus, Czechia, Albania, Luxembourg, Slovakia, Malta, Iceland.
-
-<a id="december-monthly-europe"></a>
-
-### Europe December Monthly Promo Codes
-
-**Coupon dates:** December 17, 2026 to December 31, 2026.
-
-**Availability:** Currently unavailable. The listed thresholds are for reference only until codes return.
-
-**New-user offer (select items only):**
+**Monthly offers for eligible USA customers:**
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
-| **€5 off orders €28+** | `IFPIUQ9N` or `IFPWNDOU` |
+| **$2 off orders $15+** | `IFPHA9LG` or `IFPLRL3T` |
+| **$5 off orders $38+** | `IFP3CVAA` or `IFPPRQBB` |
+| **$10 off orders $70+** | `IFPFDXDK` or `IFPQOYQY` |
+| **$14 off orders $100+** | `IFP4S5O0` or `IFPSGCQN` |
+| **$28 off orders $200+** | `IFPDEWEK` or `IFPFZJVR` |
+| **$40 off orders $300+** | `IFPR3ECK` or `IFPWQDBZ` |
+| **$58 off orders $420+** | `IFPUKIQR` or `IFPSP0KU` |
 
-**Monthly offers for existing users:**
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **€1 off orders €28+** | `IFPIUQ9N` or `IFPWNDOU` |
-| **€5 off orders €57+** | `IFPELVYA` or `IFPBGBYS` |
-| **€8 off orders €86+** | `IFPU55KF` or `IFPAUGNJ` |
-| **€15 off orders €143+** | `IFPZFMCK` or `IFP8R3HT` |
-| **€22 off orders €191+** | `IFPN5DW4` or `IFPFBA2U` |
-| **€28 off orders €258+** | `IFPAXMGN` or `IFPETGOU` |
-| **€38 off orders €354+** | `IFPQXFYC` or `IFPSCFCB` |
-| **€47 off orders €450+** | `IFPQGJ2G` or `IFP9LMHV` |
-| **€57 off orders €575+** | `IFPULEKU` or `IFPUYROK` |
-| **€67 off orders €671+** | `IFPPEEUS` or `IFPEC5JX` |
-
-![AliExpress December 2026 promo codes for Global, USA and Canada, including new-user offers](https://image.noelshack.com/fichiers/2026/51/4/1797528010-aliexpress-promo-codes-global-usa-canada-december-17-2026.jpg)
+![AliExpress promo codes and monthly coupons for December 2026, including new-user and existing-user offers](https://image.noelshack.com/fichiers/2026/51/6/1797637434-aliexpress-promo-codes-december-2026.jpg)
 
 ---
 
@@ -170,11 +134,9 @@ Use one code per order. If one doesn't work, try another code from the same disc
 **Region:** Canada  
 **Currency:** CAD
 
-<a id="december-monthly-canada"></a>
+**Coupon dates:** December 19, 2026 to December 31, 2026.
 
-### Canada December Monthly Promo Codes
-
-**Coupon dates:** December 17, 2026 to December 31, 2026.
+### Canada New User Promo Codes
 
 **New-user offer (select items only):**
 
@@ -182,20 +144,24 @@ Use one code per order. If one doesn't work, try another code from the same disc
 | --- | --- |
 | **C$8 off orders C$43+** | `IFPIUQ9N` or `IFPWNDOU` |
 
-**Monthly offers for existing users:**
+<a id="december-monthly-canada"></a>
+
+### Canada December Monthly Promo Codes
+
+**Monthly offers for eligible existing users:**
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
 | **C$2 off orders C$43+** | `IFPIUQ9N` or `IFPWNDOU` |
 | **C$8 off orders C$88+** | `IFPELVYA` or `IFPBGBYS` |
 | **C$13 off orders C$132+** | `IFPU55KF` or `IFPAUGNJ` |
-| **C$23 off orders C$221+** | `IFPZFMCK` or `IFP8R3HT` |
-| **C$34 off orders C$295+** | `IFPN5DW4` or `IFPFBA2U` |
-| **C$44 off orders C$399+** | `IFPAXMGN` or `IFPETGOU` |
-| **C$59 off orders C$547+** | `IFPQXFYC` or `IFPSCFCB` |
-| **C$74 off orders C$695+** | `IFPQGJ2G` or `IFP9LMHV` |
-| **C$88 off orders C$887+** | `IFPULEKU` or `IFPUYROK` |
-| **C$103 off orders C$1,035+** | `IFPPEEUS` or `IFPEC5JX` |
+| **C$23 off orders C$220+** | `IFPZFMCK` or `IFP8R3HT` |
+| **C$33 off orders C$294+** | `IFPN5DW4` or `IFPFBA2U` |
+| **C$44 off orders C$397+** | `IFPAXMGN` or `IFPETGOU` |
+| **C$59 off orders C$545+** | `IFPQXFYC` or `IFPSCFCB` |
+| **C$73 off orders C$692+** | `IFPQGJ2G` or `IFP9LMHV` |
+| **C$88 off orders C$884+** | `IFPULEKU` or `IFPUYROK` |
+| **C$103 off orders C$1,032+** | `IFPPEEUS` or `IFPEC5JX` |
 
 ---
 
@@ -206,11 +172,9 @@ Use one code per order. If one doesn't work, try another code from the same disc
 **Region:** Saudi Arabia  
 **Currency:** SAR
 
-<a id="december-monthly-saudi-arabia"></a>
+**Coupon dates:** December 19, 2026 to December 31, 2026.
 
-### Saudi Arabia December Monthly Promo Codes
-
-**Coupon dates:** December 17, 2026 to December 31, 2026.
+### Saudi Arabia New User Promo Codes
 
 **New-user offer (select items only):**
 
@@ -218,92 +182,24 @@ Use one code per order. If one doesn't work, try another code from the same disc
 | --- | --- |
 | **SAR23 off orders SAR112+** | `IFPIUQ9N` or `IFPWNDOU` |
 
-**Monthly offers for existing users:**
+<a id="december-monthly-saudi-arabia"></a>
+
+### Saudi Arabia December Monthly Promo Codes
+
+**Monthly offers for eligible existing users:**
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
 | **SAR7 off orders SAR112+** | `IFPIUQ9N` or `IFPWNDOU` |
 | **SAR23 off orders SAR228+** | `IFPELVYA` or `IFPBGBYS` |
 | **SAR34 off orders SAR343+** | `IFPU55KF` or `IFPAUGNJ` |
-| **SAR61 off orders SAR575+** | `IFPZFMCK` or `IFP8R3HT` |
+| **SAR61 off orders SAR574+** | `IFPZFMCK` or `IFP8R3HT` |
 | **SAR88 off orders SAR767+** | `IFPN5DW4` or `IFPFBA2U` |
 | **SAR115 off orders SAR1,037+** | `IFPAXMGN` or `IFPETGOU` |
 | **SAR154 off orders SAR1,422+** | `IFPQXFYC` or `IFPSCFCB` |
-| **SAR192 off orders SAR1,808+** | `IFPQGJ2G` or `IFP9LMHV` |
+| **SAR192 off orders SAR1,807+** | `IFPQGJ2G` or `IFP9LMHV` |
 | **SAR231 off orders SAR2,308+** | `IFPULEKU` or `IFPUYROK` |
-| **SAR269 off orders SAR2,694+** | `IFPPEEUS` or `IFPEC5JX` |
-
----
-
-<a id="ukraine-promo-codes"></a>
-
-## AliExpress Ukraine Promo Codes
-
-**Region:** Ukraine  
-**Currency:** UAH
-
-<a id="december-monthly-ukraine"></a>
-
-### Ukraine December Monthly Promo Codes
-
-**Coupon dates:** December 17, 2026 to December 31, 2026.
-
-**New-user offer (select items only):**
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **грн.299 off orders грн.1,448+** | `IFPIUQ9N` or `IFPWNDOU` |
-
-**Monthly offers for existing users:**
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **грн.99 off orders грн.1,448+** | `IFPIUQ9N` or `IFPWNDOU` |
-| **грн.299 off orders грн.2,946+** | `IFPELVYA` or `IFPBGBYS` |
-| **грн.449 off orders грн.4,444+** | `IFPU55KF` or `IFPAUGNJ` |
-| **грн.798 off orders грн.7,440+** | `IFPZFMCK` or `IFP8R3HT` |
-| **грн.1,148 off orders грн.9,936+** | `IFPN5DW4` or `IFPFBA2U` |
-| **грн.1,497 off orders грн.13,431+** | `IFPAXMGN` or `IFPETGOU` |
-| **грн.1,997 off orders грн.18,424+** | `IFPQXFYC` or `IFPSCFCB` |
-| **грн.2,496 off orders грн.23,417+** | `IFPQGJ2G` or `IFP9LMHV` |
-| **грн.2,995 off orders грн.29,908+** | `IFPULEKU` or `IFPUYROK` |
-| **грн.3,495 off orders грн.34,901+** | `IFPPEEUS` or `IFPEC5JX` |
-
----
-
-<a id="poland-promo-codes"></a>
-
-## AliExpress Poland Promo Codes
-
-**Region:** Poland  
-**Currency:** PLN
-
-<a id="december-monthly-poland"></a>
-
-### Poland December Monthly Promo Codes
-
-**Coupon dates:** December 17, 2026 to December 31, 2026.
-
-**New-user offer (select items only):**
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **25 zł off orders 125 zł+** | `IFPIUQ9N` or `IFPWNDOU` |
-
-**Monthly offers for existing users:**
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **8 zł off orders 125 zł+** | `IFPIUQ9N` or `IFPWNDOU` |
-| **25 zł off orders 254 zł+** | `IFPELVYA` or `IFPBGBYS` |
-| **38 zł off orders 383 zł+** | `IFPU55KF` or `IFPAUGNJ` |
-| **68 zł off orders 641 zł+** | `IFPZFMCK` or `IFP8R3HT` |
-| **98 zł off orders 855 zł+** | `IFPN5DW4` or `IFPFBA2U` |
-| **128 zł off orders 1,156 zł+** | `IFPAXMGN` or `IFPETGOU` |
-| **171 zł off orders 1,586 zł+** | `IFPQXFYC` or `IFPSCFCB` |
-| **214 zł off orders 2,015 zł+** | `IFPQGJ2G` or `IFP9LMHV` |
-| **257 zł off orders 2,574 zł+** | `IFPULEKU` or `IFPUYROK` |
-| **300 zł off orders 3,003 zł+** | `IFPPEEUS` or `IFPEC5JX` |
+| **SAR269 off orders SAR2,693+** | `IFPPEEUS` or `IFPEC5JX` |
 
 ---
 
@@ -314,11 +210,9 @@ Use one code per order. If one doesn't work, try another code from the same disc
 **Region:** United Kingdom  
 **Currency:** GBP
 
-<a id="december-monthly-uk"></a>
+**Coupon dates:** December 19, 2026 to December 31, 2026.
 
-### UK December Monthly Promo Codes
-
-**Coupon dates:** December 17, 2026 to December 31, 2026.
+### UK New User Promo Codes
 
 **New-user offer (select items only):**
 
@@ -326,20 +220,62 @@ Use one code per order. If one doesn't work, try another code from the same disc
 | --- | --- |
 | **£4 off orders £24+** | `IFPIUQ9N` or `IFPWNDOU` |
 
-**Monthly offers for existing users:**
+<a id="december-monthly-uk"></a>
+
+### UK December Monthly Promo Codes
+
+**Monthly offers for eligible existing users:**
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
 | **£1 off orders £24+** | `IFPIUQ9N` or `IFPWNDOU` |
 | **£4 off orders £48+** | `IFPELVYA` or `IFPBGBYS` |
 | **£7 off orders £72+** | `IFPU55KF` or `IFPAUGNJ` |
-| **£12 off orders £121+** | `IFPZFMCK` or `IFP8R3HT` |
+| **£12 off orders £120+** | `IFPZFMCK` or `IFP8R3HT` |
 | **£18 off orders £161+** | `IFPN5DW4` or `IFPFBA2U` |
 | **£24 off orders £217+** | `IFPAXMGN` or `IFPETGOU` |
-| **£32 off orders £298+** | `IFPQXFYC` or `IFPSCFCB` |
-| **£40 off orders £379+** | `IFPQGJ2G` or `IFP9LMHV` |
-| **£48 off orders £484+** | `IFPULEKU` or `IFPUYROK` |
-| **£56 off orders £564+** | `IFPPEEUS` or `IFPEC5JX` |
+| **£32 off orders £297+** | `IFPQXFYC` or `IFPSCFCB` |
+| **£40 off orders £378+** | `IFPQGJ2G` or `IFP9LMHV` |
+| **£48 off orders £483+** | `IFPULEKU` or `IFPUYROK` |
+| **£56 off orders £563+** | `IFPPEEUS` or `IFPEC5JX` |
+
+---
+
+<a id="ukraine-promo-codes"></a>
+
+## AliExpress Ukraine Promo Codes
+
+**Region:** Ukraine  
+**Currency:** UAH
+
+**Coupon dates:** December 19, 2026 to December 31, 2026.
+
+### Ukraine New User Promo Codes
+
+**New-user offer (select items only):**
+
+| Discount & minimum order | Alternative promo codes |
+| --- | --- |
+| **грн.299 off orders грн.1,448+** | `IFPIUQ9N` or `IFPWNDOU` |
+
+<a id="december-monthly-ukraine"></a>
+
+### Ukraine December Monthly Promo Codes
+
+**Monthly offers for eligible existing users:**
+
+| Discount & minimum order | Alternative promo codes |
+| --- | --- |
+| **грн.99 off orders грн.1,448+** | `IFPIUQ9N` or `IFPWNDOU` |
+| **грн.298 off orders грн.2,939+** | `IFPELVYA` or `IFPBGBYS` |
+| **грн.448 off orders грн.4,434+** | `IFPU55KF` or `IFPAUGNJ` |
+| **грн.796 off orders грн.7,422+** | `IFPZFMCK` or `IFP8R3HT` |
+| **грн.1,145 off orders грн.9,913+** | `IFPN5DW4` or `IFPFBA2U` |
+| **грн.1,494 off orders грн.13,399+** | `IFPAXMGN` or `IFPETGOU` |
+| **грн.1,992 off orders грн.18,380+** | `IFPQXFYC` or `IFPSCFCB` |
+| **грн.2,490 off orders грн.23,361+** | `IFPQGJ2G` or `IFP9LMHV` |
+| **грн.2,988 off orders грн.29,836+** | `IFPULEKU` or `IFPUYROK` |
+| **грн.3,486 off orders грн.34,817+** | `IFPPEEUS` or `IFPEC5JX` |
 
 ---
 
@@ -350,11 +286,9 @@ Use one code per order. If one doesn't work, try another code from the same disc
 **Region:** Australia  
 **Currency:** AUD
 
-<a id="december-monthly-australia"></a>
+**Coupon dates:** December 19, 2026 to December 31, 2026.
 
-### Australia December Monthly Promo Codes
-
-**Coupon dates:** December 17, 2026 to December 31, 2026.
+### Australia New User Promo Codes
 
 **New-user offer (select items only):**
 
@@ -362,56 +296,24 @@ Use one code per order. If one doesn't work, try another code from the same disc
 | --- | --- |
 | **AU$9 off orders AU$46+** | `IFPIUQ9N` or `IFPWNDOU` |
 
-**Monthly offers for existing users:**
+<a id="december-monthly-australia"></a>
+
+### Australia December Monthly Promo Codes
+
+**Monthly offers for eligible existing users:**
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
 | **AU$3 off orders AU$46+** | `IFPIUQ9N` or `IFPWNDOU` |
-| **AU$9 off orders AU$94+** | `IFPELVYA` or `IFPBGBYS` |
-| **AU$14 off orders AU$141+** | `IFPU55KF` or `IFPAUGNJ` |
-| **AU$25 off orders AU$237+** | `IFPZFMCK` or `IFP8R3HT` |
-| **AU$36 off orders AU$316+** | `IFPN5DW4` or `IFPFBA2U` |
-| **AU$47 off orders AU$427+** | `IFPAXMGN` or `IFPETGOU` |
-| **AU$63 off orders AU$585+** | `IFPQXFYC` or `IFPSCFCB` |
-| **AU$79 off orders AU$744+** | `IFPQGJ2G` or `IFP9LMHV` |
-| **AU$95 off orders AU$949+** | `IFPULEKU` or `IFPUYROK` |
-| **AU$110 off orders AU$1,108+** | `IFPPEEUS` or `IFPEC5JX` |
-
----
-
-<a id="switzerland-promo-codes"></a>
-
-## AliExpress Switzerland Promo Codes
-
-**Region:** Switzerland  
-**Currency:** CHF
-
-<a id="december-monthly-switzerland"></a>
-
-### Switzerland December Monthly Promo Codes
-
-**Coupon dates:** December 17, 2026 to December 31, 2026.
-
-**New-user offer (select items only):**
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **CHF 5 off orders CHF 26+** | `IFPIUQ9N` or `IFPWNDOU` |
-
-**Monthly offers for existing users:**
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **CHF 1 off orders CHF 26+** | `IFPIUQ9N` or `IFPWNDOU` |
-| **CHF 5 off orders CHF 53+** | `IFPELVYA` or `IFPBGBYS` |
-| **CHF 8 off orders CHF 80+** | `IFPU55KF` or `IFPAUGNJ` |
-| **CHF 14 off orders CHF 133+** | `IFPZFMCK` or `IFP8R3HT` |
-| **CHF 20 off orders CHF 178+** | `IFPN5DW4` or `IFPFBA2U` |
-| **CHF 26 off orders CHF 240+** | `IFPAXMGN` or `IFPETGOU` |
-| **CHF 35 off orders CHF 329+** | `IFPQXFYC` or `IFPSCFCB` |
-| **CHF 44 off orders CHF 418+** | `IFPQGJ2G` or `IFP9LMHV` |
-| **CHF 53 off orders CHF 533+** | `IFPULEKU` or `IFPUYROK` |
-| **CHF 62 off orders CHF 622+** | `IFPPEEUS` or `IFPEC5JX` |
+| **AU$9 off orders AU$93+** | `IFPELVYA` or `IFPBGBYS` |
+| **AU$14 off orders AU$140+** | `IFPU55KF` or `IFPAUGNJ` |
+| **AU$25 off orders AU$235+** | `IFPZFMCK` or `IFP8R3HT` |
+| **AU$36 off orders AU$313+** | `IFPN5DW4` or `IFPFBA2U` |
+| **AU$47 off orders AU$423+** | `IFPAXMGN` or `IFPETGOU` |
+| **AU$62 off orders AU$581+** | `IFPQXFYC` or `IFPSCFCB` |
+| **AU$78 off orders AU$738+** | `IFPQGJ2G` or `IFP9LMHV` |
+| **AU$94 off orders AU$942+** | `IFPULEKU` or `IFPUYROK` |
+| **AU$110 off orders AU$1,100+** | `IFPPEEUS` or `IFPEC5JX` |
 
 ---
 
@@ -422,11 +324,9 @@ Use one code per order. If one doesn't work, try another code from the same disc
 **Region:** United Arab Emirates  
 **Currency:** AED
 
-<a id="december-monthly-uae"></a>
+**Coupon dates:** December 19, 2026 to December 31, 2026.
 
-### UAE December Monthly Promo Codes
-
-**Coupon dates:** December 17, 2026 to December 31, 2026.
+### UAE New User Promo Codes
 
 **New-user offer (select items only):**
 
@@ -434,7 +334,11 @@ Use one code per order. If one doesn't work, try another code from the same disc
 | --- | --- |
 | **AED22 off orders AED110+** | `IFPIUQ9N` or `IFPWNDOU` |
 
-**Monthly offers for existing users:**
+<a id="december-monthly-uae"></a>
+
+### UAE December Monthly Promo Codes
+
+**Monthly offers for eligible existing users:**
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -451,42 +355,6 @@ Use one code per order. If one doesn't work, try another code from the same disc
 
 ---
 
-<a id="brazil-promo-codes"></a>
-
-## AliExpress Brazil Promo Codes
-
-**Region:** Brazil  
-**Currency:** BRL
-
-<a id="december-monthly-brazil"></a>
-
-### Brazil December Monthly Promo Codes
-
-**Coupon dates:** December 17, 2026 to December 31, 2026.
-
-**New-user offer (select items only):**
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **R$37 off orders R$180+** | `IFPIUQ9N` or `IFPWNDOU` |
-
-**Monthly offers for existing users:**
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **R$12 off orders R$180+** | `IFPIUQ9N` or `IFPWNDOU` |
-| **R$37 off orders R$366+** | `IFPELVYA` or `IFPBGBYS` |
-| **R$55 off orders R$552+** | `IFPU55KF` or `IFPAUGNJ` |
-| **R$99 off orders R$923+** | `IFPZFMCK` or `IFP8R3HT` |
-| **R$142 off orders R$1,233+** | `IFPN5DW4` or `IFPFBA2U` |
-| **R$185 off orders R$1,667+** | `IFPAXMGN` or `IFPETGOU` |
-| **R$247 off orders R$2,286+** | `IFPQXFYC` or `IFPSCFCB` |
-| **R$309 off orders R$2,906+** | `IFPQGJ2G` or `IFP9LMHV` |
-| **R$371 off orders R$3,711+** | `IFPULEKU` or `IFPUYROK` |
-| **R$433 off orders R$4,330+** | `IFPPEEUS` or `IFPEC5JX` |
-
----
-
 <a id="oman-promo-codes"></a>
 
 ## AliExpress Oman Promo Codes
@@ -494,11 +362,9 @@ Use one code per order. If one doesn't work, try another code from the same disc
 **Region:** Oman  
 **Currency:** OMR
 
-<a id="december-monthly-oman"></a>
+**Coupon dates:** December 19, 2026 to December 31, 2026.
 
-### Oman December Monthly Promo Codes
-
-**Coupon dates:** December 17, 2026 to December 31, 2026.
+### Oman New User Promo Codes
 
 **New-user offer (select items only):**
 
@@ -506,7 +372,11 @@ Use one code per order. If one doesn't work, try another code from the same disc
 | --- | --- |
 | **OMR2 off orders OMR12+** | `IFPIUQ9N` or `IFPWNDOU` |
 
-**Monthly offers for existing users:**
+<a id="december-monthly-oman"></a>
+
+### Oman December Monthly Promo Codes
+
+**Monthly offers for eligible existing users:**
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -530,11 +400,9 @@ Use one code per order. If one doesn't work, try another code from the same disc
 **Region:** Kuwait  
 **Currency:** KWD
 
-<a id="december-monthly-kuwait"></a>
+**Coupon dates:** December 19, 2026 to December 31, 2026.
 
-### Kuwait December Monthly Promo Codes
-
-**Coupon dates:** December 17, 2026 to December 31, 2026.
+### Kuwait New User Promo Codes
 
 **New-user offer (select items only):**
 
@@ -542,7 +410,11 @@ Use one code per order. If one doesn't work, try another code from the same disc
 | --- | --- |
 | **KWD1 off orders KWD10+** | `IFPIUQ9N` or `IFPWNDOU` |
 
-**Monthly offers for existing users:**
+<a id="december-monthly-kuwait"></a>
+
+### Kuwait December Monthly Promo Codes
+
+**Monthly offers for eligible existing users:**
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -559,42 +431,6 @@ Use one code per order. If one doesn't work, try another code from the same disc
 
 ---
 
-<a id="mexico-promo-codes"></a>
-
-## AliExpress Mexico Promo Codes
-
-**Region:** Mexico  
-**Currency:** MXN
-
-<a id="december-monthly-mexico"></a>
-
-### Mexico December Monthly Promo Codes
-
-**Coupon dates:** December 17, 2026 to December 31, 2026.
-
-**New-user offer (select items only):**
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **MX$122 off orders MX$591+** | `IFPIUQ9N` or `IFPWNDOU` |
-
-**Monthly offers for existing users:**
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **MX$40 off orders MX$591+** | `IFPIUQ9N` or `IFPWNDOU` |
-| **MX$122 off orders MX$1,202+** | `IFPELVYA` or `IFPBGBYS` |
-| **MX$183 off orders MX$1,813+** | `IFPU55KF` or `IFPAUGNJ` |
-| **MX$325 off orders MX$3,035+** | `IFPZFMCK` or `IFP8R3HT` |
-| **MX$468 off orders MX$4,054+** | `IFPN5DW4` or `IFPFBA2U` |
-| **MX$611 off orders MX$5,479+** | `IFPAXMGN` or `IFPETGOU` |
-| **MX$814 off orders MX$7,516+** | `IFPQXFYC` or `IFPSCFCB` |
-| **MX$1,018 off orders MX$9,553+** | `IFPQGJ2G` or `IFP9LMHV` |
-| **MX$1,222 off orders MX$12,201+** | `IFPULEKU` or `IFPUYROK` |
-| **MX$1,425 off orders MX$14,237+** | `IFPPEEUS` or `IFPEC5JX` |
-
----
-
 <a id="qatar-promo-codes"></a>
 
 ## AliExpress Qatar Promo Codes
@@ -602,11 +438,9 @@ Use one code per order. If one doesn't work, try another code from the same disc
 **Region:** Qatar  
 **Currency:** QAR
 
-<a id="december-monthly-qatar"></a>
+**Coupon dates:** December 19, 2026 to December 31, 2026.
 
-### Qatar December Monthly Promo Codes
-
-**Coupon dates:** December 17, 2026 to December 31, 2026.
+### Qatar New User Promo Codes
 
 **New-user offer (select items only):**
 
@@ -614,7 +448,11 @@ Use one code per order. If one doesn't work, try another code from the same disc
 | --- | --- |
 | **QAR22 off orders QAR110+** | `IFPIUQ9N` or `IFPWNDOU` |
 
-**Monthly offers for existing users:**
+<a id="december-monthly-qatar"></a>
+
+### Qatar December Monthly Promo Codes
+
+**Monthly offers for eligible existing users:**
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -638,11 +476,9 @@ Use one code per order. If one doesn't work, try another code from the same disc
 **Region:** Bahrain  
 **Currency:** BHD
 
-<a id="december-monthly-bahrain"></a>
+**Coupon dates:** December 19, 2026 to December 31, 2026.
 
-### Bahrain December Monthly Promo Codes
-
-**Coupon dates:** December 17, 2026 to December 31, 2026.
+### Bahrain New User Promo Codes
 
 **New-user offer (select items only):**
 
@@ -650,7 +486,11 @@ Use one code per order. If one doesn't work, try another code from the same disc
 | --- | --- |
 | **BHD2 off orders BHD12+** | `IFPIUQ9N` or `IFPWNDOU` |
 
-**Monthly offers for existing users:**
+<a id="december-monthly-bahrain"></a>
+
+### Bahrain December Monthly Promo Codes
+
+**Monthly offers for eligible existing users:**
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
@@ -667,6 +507,82 @@ Use one code per order. If one doesn't work, try another code from the same disc
 
 ---
 
+<a id="brazil-promo-codes"></a>
+
+## AliExpress Brazil Promo Codes
+
+**Region:** Brazil  
+**Currency:** BRL
+
+**Coupon dates:** December 19, 2026 to December 31, 2026.
+
+### Brazil New User Promo Codes
+
+**New-user offer (select items only):**
+
+| Discount & minimum order | Alternative promo codes |
+| --- | --- |
+| **R$37 off orders R$180+** | `IFPIUQ9N` or `IFPWNDOU` |
+
+<a id="december-monthly-brazil"></a>
+
+### Brazil December Monthly Promo Codes
+
+**Monthly offers for eligible existing users:**
+
+| Discount & minimum order | Alternative promo codes |
+| --- | --- |
+| **R$12 off orders R$180+** | `IFPIUQ9N` or `IFPWNDOU` |
+| **R$36 off orders R$363+** | `IFPELVYA` or `IFPBGBYS` |
+| **R$55 off orders R$548+** | `IFPU55KF` or `IFPAUGNJ` |
+| **R$98 off orders R$917+** | `IFPZFMCK` or `IFP8R3HT` |
+| **R$141 off orders R$1,224+** | `IFPN5DW4` or `IFPFBA2U` |
+| **R$184 off orders R$1,654+** | `IFPAXMGN` or `IFPETGOU` |
+| **R$245 off orders R$2,269+** | `IFPQXFYC` or `IFPSCFCB` |
+| **R$307 off orders R$2,884+** | `IFPQGJ2G` or `IFP9LMHV` |
+| **R$368 off orders R$3,683+** | `IFPULEKU` or `IFPUYROK` |
+| **R$430 off orders R$4,298+** | `IFPPEEUS` or `IFPEC5JX` |
+
+---
+
+<a id="mexico-promo-codes"></a>
+
+## AliExpress Mexico Promo Codes
+
+**Region:** Mexico  
+**Currency:** MXN
+
+**Coupon dates:** December 19, 2026 to December 31, 2026.
+
+### Mexico New User Promo Codes
+
+**New-user offer (select items only):**
+
+| Discount & minimum order | Alternative promo codes |
+| --- | --- |
+| **MX$122 off orders MX$591+** | `IFPIUQ9N` or `IFPWNDOU` |
+
+<a id="december-monthly-mexico"></a>
+
+### Mexico December Monthly Promo Codes
+
+**Monthly offers for eligible existing users:**
+
+| Discount & minimum order | Alternative promo codes |
+| --- | --- |
+| **MX$40 off orders MX$591+** | `IFPIUQ9N` or `IFPWNDOU` |
+| **MX$122 off orders MX$1,200+** | `IFPELVYA` or `IFPBGBYS` |
+| **MX$183 off orders MX$1,811+** | `IFPU55KF` or `IFPAUGNJ` |
+| **MX$325 off orders MX$3,031+** | `IFPZFMCK` or `IFP8R3HT` |
+| **MX$467 off orders MX$4,048+** | `IFPN5DW4` or `IFPFBA2U` |
+| **MX$610 off orders MX$5,472+** | `IFPAXMGN` or `IFPETGOU` |
+| **MX$813 off orders MX$7,506+** | `IFPQXFYC` or `IFPSCFCB` |
+| **MX$1,016 off orders MX$9,539+** | `IFPQGJ2G` or `IFP9LMHV` |
+| **MX$1,220 off orders MX$12,184+** | `IFPULEKU` or `IFPUYROK` |
+| **MX$1,423 off orders MX$14,217+** | `IFPPEEUS` or `IFPEC5JX` |
+
+---
+
 <a id="chile-promo-codes"></a>
 
 ## AliExpress Chile Promo Codes
@@ -674,11 +590,9 @@ Use one code per order. If one doesn't work, try another code from the same disc
 **Region:** Chile  
 **Currency:** CLP
 
-<a id="december-monthly-chile"></a>
+**Coupon dates:** December 19, 2026 to December 31, 2026.
 
-### Chile December Monthly Promo Codes
-
-**Coupon dates:** December 17, 2026 to December 31, 2026.
+### Chile New User Promo Codes
 
 **New-user offer (select items only):**
 
@@ -686,92 +600,24 @@ Use one code per order. If one doesn't work, try another code from the same disc
 | --- | --- |
 | **CLP$6,276 off orders CLP$30,333+** | `IFPIUQ9N` or `IFPWNDOU` |
 
-**Monthly offers for existing users:**
+<a id="december-monthly-chile"></a>
+
+### Chile December Monthly Promo Codes
+
+**Monthly offers for eligible existing users:**
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
 | **CLP$2,092 off orders CLP$30,333+** | `IFPIUQ9N` or `IFPWNDOU` |
-| **CLP$6,276 off orders CLP$61,712+** | `IFPELVYA` or `IFPBGBYS` |
-| **CLP$9,414 off orders CLP$93,092+** | `IFPU55KF` or `IFPAUGNJ` |
-| **CLP$16,736 off orders CLP$155,850+** | `IFPZFMCK` or `IFP8R3HT` |
-| **CLP$24,057 off orders CLP$208,148+** | `IFPN5DW4` or `IFPFBA2U` |
-| **CLP$31,379 off orders CLP$281,366+** | `IFPAXMGN` or `IFPETGOU` |
-| **CLP$41,839 off orders CLP$385,964+** | `IFPQXFYC` or `IFPSCFCB` |
-| **CLP$52,299 off orders CLP$490,561+** | `IFPQGJ2G` or `IFP9LMHV` |
-| **CLP$62,758 off orders CLP$626,537+** | `IFPULEKU` or `IFPUYROK` |
-| **CLP$73,218 off orders CLP$731,134+** | `IFPPEEUS` or `IFPEC5JX` |
-
----
-
-<a id="hungary-promo-codes"></a>
-
-## AliExpress Hungary Promo Codes
-
-**Region:** Hungary  
-**Currency:** HUF
-
-<a id="december-monthly-hungary"></a>
-
-### Hungary December Monthly Promo Codes
-
-**Coupon dates:** December 17, 2026 to December 31, 2026.
-
-**New-user offer (select items only):**
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **HUF2,118 off orders HUF10,241+** | `IFPIUQ9N` or `IFPWNDOU` |
-
-**Monthly offers for existing users:**
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **HUF706 off orders HUF10,241+** | `IFPIUQ9N` or `IFPWNDOU` |
-| **HUF2,118 off orders HUF20,834+** | `IFPELVYA` or `IFPBGBYS` |
-| **HUF3,178 off orders HUF31,428+** | `IFPU55KF` or `IFPAUGNJ` |
-| **HUF5,649 off orders HUF52,615+** | `IFPZFMCK` or `IFP8R3HT` |
-| **HUF8,121 off orders HUF70,270+** | `IFPN5DW4` or `IFPFBA2U` |
-| **HUF10,593 off orders HUF94,988+** | `IFPAXMGN` or `IFPETGOU` |
-| **HUF14,124 off orders HUF130,300+** | `IFPQXFYC` or `IFPSCFCB` |
-| **HUF17,655 off orders HUF165,612+** | `IFPQGJ2G` or `IFP9LMHV` |
-| **HUF21,186 off orders HUF211,516+** | `IFPULEKU` or `IFPUYROK` |
-| **HUF24,718 off orders HUF246,828+** | `IFPPEEUS` or `IFPEC5JX` |
-
----
-
-<a id="czech-republic-promo-codes"></a>
-
-## AliExpress Czech Republic Promo Codes
-
-**Region:** Czech Republic (Czechia)  
-**Currency:** CZK
-
-<a id="december-monthly-czech-republic"></a>
-
-### Czech Republic December Monthly Promo Codes
-
-**Coupon dates:** December 17, 2026 to December 31, 2026.
-
-**New-user offer (select items only):**
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **CZK141 off orders CZK682+** | `IFPIUQ9N` or `IFPWNDOU` |
-
-**Monthly offers for existing users:**
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **CZK47 off orders CZK682+** | `IFPIUQ9N` or `IFPWNDOU` |
-| **CZK141 off orders CZK1,387+** | `IFPELVYA` or `IFPBGBYS` |
-| **CZK211 off orders CZK2,092+** | `IFPU55KF` or `IFPAUGNJ` |
-| **CZK376 off orders CZK3,502+** | `IFPZFMCK` or `IFP8R3HT` |
-| **CZK540 off orders CZK4,677+** | `IFPN5DW4` or `IFPFBA2U` |
-| **CZK705 off orders CZK6,322+** | `IFPAXMGN` or `IFPETGOU` |
-| **CZK940 off orders CZK8,672+** | `IFPQXFYC` or `IFPSCFCB` |
-| **CZK1,175 off orders CZK11,022+** | `IFPQGJ2G` or `IFP9LMHV` |
-| **CZK1,410 off orders CZK14,077+** | `IFPULEKU` or `IFPUYROK` |
-| **CZK1,645 off orders CZK16,427+** | `IFPPEEUS` or `IFPEC5JX` |
+| **CLP$6,263 off orders CLP$61,591+** | `IFPELVYA` or `IFPBGBYS` |
+| **CLP$9,395 off orders CLP$92,908+** | `IFPU55KF` or `IFPAUGNJ` |
+| **CLP$16,703 off orders CLP$155,543+** | `IFPZFMCK` or `IFP8R3HT` |
+| **CLP$24,010 off orders CLP$207,739+** | `IFPN5DW4` or `IFPFBA2U` |
+| **CLP$31,317 off orders CLP$280,813+** | `IFPAXMGN` or `IFPETGOU` |
+| **CLP$41,757 off orders CLP$385,204+** | `IFPQXFYC` or `IFPSCFCB` |
+| **CLP$52,196 off orders CLP$489,595+** | `IFPQGJ2G` or `IFP9LMHV` |
+| **CLP$62,635 off orders CLP$625,304+** | `IFPULEKU` or `IFPUYROK` |
+| **CLP$73,074 off orders CLP$729,695+** | `IFPPEEUS` or `IFPEC5JX` |
 
 ---
 
@@ -782,11 +628,9 @@ Use one code per order. If one doesn't work, try another code from the same disc
 **Region:** Japan  
 **Currency:** JPY
 
-<a id="december-monthly-japan"></a>
+**Coupon dates:** December 19, 2026 to December 31, 2026.
 
-### Japan December Monthly Promo Codes
-
-**Coupon dates:** December 17, 2026 to December 31, 2026.
+### Japan New User Promo Codes
 
 **New-user offer (select items only):**
 
@@ -794,56 +638,55 @@ Use one code per order. If one doesn't work, try another code from the same disc
 | --- | --- |
 | **990円 off orders 4,790円+** | `IFPIUQ9N` or `IFPWNDOU` |
 
-**Monthly offers for existing users:**
+<a id="december-monthly-japan"></a>
+
+### Japan December Monthly Promo Codes
+
+**Monthly offers for eligible existing users:**
 
 | Discount & minimum order | Alternative promo codes |
 | --- | --- |
 | **330円 off orders 4,790円+** | `IFPIUQ9N` or `IFPWNDOU` |
-| **991円 off orders 9,745円+** | `IFPELVYA` or `IFPBGBYS` |
-| **1,487円 off orders 14,700円+** | `IFPU55KF` or `IFPAUGNJ` |
-| **2,643円 off orders 24,610円+** | `IFPZFMCK` or `IFP8R3HT` |
-| **3,799円 off orders 32,869円+** | `IFPN5DW4` or `IFPFBA2U` |
-| **4,955円 off orders 44,431円+** | `IFPAXMGN` or `IFPETGOU` |
-| **6,607円 off orders 60,948円+** | `IFPQXFYC` or `IFPSCFCB` |
-| **8,258円 off orders 77,465円+** | `IFPQGJ2G` or `IFP9LMHV` |
-| **9,910円 off orders 98,937円+** | `IFPULEKU` or `IFPUYROK` |
-| **11,562円 off orders 115,454円+** | `IFPPEEUS` or `IFPEC5JX` |
+| **986円 off orders 9,696円+** | `IFPELVYA` or `IFPBGBYS` |
+| **1,479円 off orders 14,626円+** | `IFPU55KF` or `IFPAUGNJ` |
+| **2,629円 off orders 24,487円+** | `IFPZFMCK` or `IFP8R3HT` |
+| **3,780円 off orders 32,704円+** | `IFPN5DW4` or `IFPFBA2U` |
+| **4,930円 off orders 44,208円+** | `IFPAXMGN` or `IFPETGOU` |
+| **6,574円 off orders 60,642円+** | `IFPQXFYC` or `IFPSCFCB` |
+| **8,217円 off orders 77,076円+** | `IFPQGJ2G` or `IFP9LMHV` |
+| **9,860円 off orders 98,440円+** | `IFPULEKU` or `IFPUYROK` |
+| **11,504円 off orders 114,874円+** | `IFPPEEUS` or `IFPEC5JX` |
 
 ---
 
+<a id="europe-promo-codes"></a>
+<a id="aliexpress-europe-promo-codes"></a>
+<a id="december-monthly-europe"></a>
+<a id="europe-december-monthly-promo-codes"></a>
+<a id="poland-promo-codes"></a>
+<a id="aliexpress-poland-promo-codes"></a>
+<a id="december-monthly-poland"></a>
+<a id="poland-december-monthly-promo-codes"></a>
+<a id="switzerland-promo-codes"></a>
+<a id="aliexpress-switzerland-promo-codes"></a>
+<a id="december-monthly-switzerland"></a>
+<a id="switzerland-december-monthly-promo-codes"></a>
+<a id="hungary-promo-codes"></a>
+<a id="aliexpress-hungary-promo-codes"></a>
+<a id="december-monthly-hungary"></a>
+<a id="hungary-december-monthly-promo-codes"></a>
+<a id="czech-republic-promo-codes"></a>
+<a id="aliexpress-czech-republic-promo-codes"></a>
+<a id="december-monthly-czech-republic"></a>
+<a id="czech-republic-december-monthly-promo-codes"></a>
 <a id="sweden-promo-codes"></a>
-
-## AliExpress Sweden Promo Codes
-
-**Region:** Sweden  
-**Currency:** SEK
-
+<a id="aliexpress-sweden-promo-codes"></a>
 <a id="december-monthly-sweden"></a>
+<a id="sweden-december-monthly-promo-codes"></a>
 
-### Sweden December Monthly Promo Codes
+## European Monthly Coupon Availability
 
-**Coupon dates:** December 17, 2026 to December 31, 2026.
-
-**New-user offer (select items only):**
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **65 kr off orders 317 kr+** | `IFPIUQ9N` or `IFPWNDOU` |
-
-**Monthly offers for existing users:**
-
-| Discount & minimum order | Alternative promo codes |
-| --- | --- |
-| **21 kr off orders 317 kr+** | `IFPIUQ9N` or `IFPWNDOU` |
-| **65 kr off orders 645 kr+** | `IFPELVYA` or `IFPBGBYS` |
-| **98 kr off orders 973 kr+** | `IFPU55KF` or `IFPAUGNJ` |
-| **174 kr off orders 1,629 kr+** | `IFPZFMCK` or `IFP8R3HT` |
-| **251 kr off orders 2,175 kr+** | `IFPN5DW4` or `IFPFBA2U` |
-| **327 kr off orders 2,940 kr+** | `IFPAXMGN` or `IFPETGOU` |
-| **437 kr off orders 4,033 kr+** | `IFPQXFYC` or `IFPSCFCB` |
-| **546 kr off orders 5,125 kr+** | `IFPQGJ2G` or `IFP9LMHV` |
-| **655 kr off orders 6,546 kr+** | `IFPULEKU` or `IFPUYROK` |
-| **764 kr off orders 7,639 kr+** | `IFPPEEUS` or `IFPEC5JX` |
+Monthly coupons are currently not working in European markets including France, Germany, Spain, Italy, Poland, Switzerland, Hungary, Czechia and Sweden. The unavailable offers have been removed from this guide and the calculator. The [United Kingdom](#aliexpress-uk-promo-codes) and [Ukraine](#aliexpress-ukraine-promo-codes) have separate offers; see their tables above. Check back for updates.
 
 ---
 
@@ -851,11 +694,11 @@ Use one code per order. If one doesn't work, try another code from the same disc
 
 ## AliExpress December 2026 Sale Calendar
 
-| Promotion | Dates | Status on December 17 |
+| Promotion | Dates | Status on December 18 |
 | --- | --- | --- |
-| [December monthly promo codes](#global-december-monthly-promo-codes) | December 17, 2026 to December 31, 2026 | Listed offers |
-| [Additional USA monthly promo codes](#usa-december-monthly-promo-codes) | December 3, 2026 to December 31, 2026 (Pacific Time) | Listed offers |
-| [USA first-order coupons](#usa-first-order-promo-codes) | December 16, 2026 to December 31, 2026 | Listed offers |
+| [December monthly promo codes](#global-december-monthly-promo-codes) | December 19, 2026 to December 31, 2026 | Updated listing |
+| [USA monthly promo codes](#usa-december-monthly-promo-codes) | December 19, 2026 to December 31, 2026 | Updated listing |
+| [USA first-order coupons](#usa-first-order-promo-codes) | December 19, 2026 to December 31, 2026 | Updated listing |
 | [Gift Season / Christmas Sale](#gift-season) | December 7, 2026 to December 14, 2026 | Ended |
 
 The promotional calendar also lists Snowfall Offers, Sunshine Savings, Los Reyes Magos, Brand Day and Payday. No separate coupon list or verified availability is supplied for these promotions yet.
@@ -1018,7 +861,7 @@ The November Black Friday / Cyber Monday campaign ended December 4, 2026. These 
 
 ### When do AliExpress December 2026 promo codes expire?
 
-The monthly campaign schedule is December 3, 2026 to January 1, 2027 (Eastern Time). The current coupon listing covers December 17, 2026 to December 31, 2026, including USA first-order offers. The additional USA monthly codes are listed for December 3, 2026 to December 31, 2026 (Pacific Time). December 17 is the listing update date, not a confirmed new campaign launch. New global codes expire 12 hours after first use. Exact expiration times and availability may vary; check at checkout.
+The December monthly campaign is scheduled from December 3, 2026 to January 1, 2027 (Eastern Time). The coupon listing above covers December 19, 2026 to December 31, 2026, including USA first-order offers. The new global codes expire 12 hours after first use. Coupons are subject to redemption limits, eligibility and availability; check the expiration and discount at checkout.
 
 <a id="biggest-december-discounts"></a>
 <a id="biggest-aliexpress-discounts"></a>
@@ -1031,30 +874,24 @@ Compare the highest monthly discount tiers by region and currency. First-order o
 | --- | --- |
 | [Global (USD)](#aliexpress-global-promo-codes) | $70 off $699+ |
 | [USA (USD)](#aliexpress-usa-promo-codes) | $58 off $420+ |
-| [Europe (EUR)](#aliexpress-europe-promo-codes) | €67 off €671+ (currently unavailable) |
-| [Canada (CAD)](#aliexpress-canada-promo-codes) | C$103 off C$1,035+ |
-| [Saudi Arabia (SAR)](#aliexpress-saudi-arabia-promo-codes) | SAR269 off SAR2,694+ |
-| [Ukraine (UAH)](#aliexpress-ukraine-promo-codes) | грн.3,495 off грн.34,901+ |
-| [Poland (PLN)](#aliexpress-poland-promo-codes) | 300 zł off 3,003 zł+ |
-| [UK (GBP)](#aliexpress-uk-promo-codes) | £56 off £564+ |
-| [Australia (AUD)](#aliexpress-australia-promo-codes) | AU$110 off AU$1,108+ |
-| [Switzerland (CHF)](#aliexpress-switzerland-promo-codes) | CHF 62 off CHF 622+ |
+| [Canada (CAD)](#aliexpress-canada-promo-codes) | C$103 off C$1,032+ |
+| [Saudi Arabia (SAR)](#aliexpress-saudi-arabia-promo-codes) | SAR269 off SAR2,693+ |
+| [UK (GBP)](#aliexpress-uk-promo-codes) | £56 off £563+ |
+| [Ukraine (UAH)](#aliexpress-ukraine-promo-codes) | грн.3,486 off грн.34,817+ |
+| [Australia (AUD)](#aliexpress-australia-promo-codes) | AU$110 off AU$1,100+ |
 | [UAE (AED)](#aliexpress-uae-promo-codes) | AED264 off AED2,645+ |
-| [Brazil (BRL)](#aliexpress-brazil-promo-codes) | R$433 off R$4,330+ |
 | [Oman (OMR)](#aliexpress-oman-promo-codes) | OMR27 off OMR279+ |
 | [Kuwait (KWD)](#aliexpress-kuwait-promo-codes) | KWD22 off KWD227+ |
-| [Mexico (MXN)](#aliexpress-mexico-promo-codes) | MX$1,425 off MX$14,237+ |
 | [Qatar (QAR)](#aliexpress-qatar-promo-codes) | QAR264 off QAR2,639+ |
 | [Bahrain (BHD)](#aliexpress-bahrain-promo-codes) | BHD27 off BHD273+ |
-| [Chile (CLP)](#aliexpress-chile-promo-codes) | CLP$73,218 off CLP$731,134+ |
-| [Hungary (HUF)](#aliexpress-hungary-promo-codes) | HUF24,718 off HUF246,828+ |
-| [Czech Republic (CZK)](#aliexpress-czech-republic-promo-codes) | CZK1,645 off CZK16,427+ |
-| [Japan (JPY)](#aliexpress-japan-promo-codes) | 11,562円 off 115,454円+ |
-| [Sweden (SEK)](#aliexpress-sweden-promo-codes) | 764 kr off 7,639 kr+ |
+| [Brazil (BRL)](#aliexpress-brazil-promo-codes) | R$430 off R$4,298+ |
+| [Mexico (MXN)](#aliexpress-mexico-promo-codes) | MX$1,423 off MX$14,217+ |
+| [Chile (CLP)](#aliexpress-chile-promo-codes) | CLP$73,074 off CLP$729,695+ |
+| [Japan (JPY)](#aliexpress-japan-promo-codes) | 11,504円 off 114,874円+ |
 
 ### What are the AliExpress promo codes for the USA in December 2026?
 
-The [USA monthly table](#usa-december-monthly-promo-codes) includes seven regular tiers from $2 off $15+ to $58 off $420+. The [USA first-order table](#usa-first-order-promo-codes) contains three additional tiers for eligible new buyers. Each tier lists three alternative promo codes. The additional USA monthly offer also advertises $1 in free credit for everyone, subject to offer terms.
+The [USA monthly table](#usa-december-monthly-promo-codes) includes seven regular tiers from $2 off $15+ to $58 off $420+. The [USA first-order table](#usa-first-order-promo-codes) contains three additional tiers for eligible new buyers. Each tier lists two alternative promo codes.
 
 ### Do AliExpress Global promo codes work in the USA?
 
@@ -1068,21 +905,21 @@ The [Global table](#global-december-monthly-promo-codes) lists ten regular tiers
 
 ### Where can I find AliExpress coupon codes for Europe?
 
-The [Europe coupon table](#aliexpress-europe-promo-codes) retains the latest EUR thresholds for reference, up to €67 off €671+. European codes are currently unavailable; check back for updates.
+European monthly coupons are currently unavailable in France, Germany, Spain, Italy, Poland, Switzerland, Hungary, Czechia and Sweden, among other affected markets. The [UK](#aliexpress-uk-promo-codes) and [Ukraine](#aliexpress-ukraine-promo-codes) have separate offers. Check the [European availability update](#european-monthly-coupon-availability) before shopping.
 
 <a id="what-is-the-best-aliexpress-promo-code-for-canada-in-2026"></a>
 
 ### What is the best AliExpress promo code for Canada in December 2026?
 
-The [Canada monthly table](#aliexpress-canada-promo-codes) includes C$8 off C$43+ for new users or C$2 off C$43+ for existing users, and regular discounts up to C$103 off C$1,035+. For a C$300 qualifying subtotal, the best listed tier is C$34 off C$295+. Use the calculator for your own subtotal.
+The [Canada monthly table](#aliexpress-canada-promo-codes) includes C$8 off C$43+ for new users or C$2 off C$43+ for existing users, and regular discounts up to C$103 off C$1,032+. For a C$300 qualifying subtotal, the best listed tier is C$33 off C$294+. Use the calculator for your own subtotal.
 
 ### Where can I find AliExpress UK discount codes and vouchers?
 
-The [UK discount codes](#aliexpress-uk-promo-codes) range from £4 off £48+ to £56 off £564+. For a £200 qualifying order, the best listed discount is £18, before other charges.
+The [UK discount codes](#aliexpress-uk-promo-codes) range from £4 off £48+ to £56 off £563+. For a £200 qualifying order, the best listed discount is £18, before other charges.
 
 ### Are there AliExpress promo codes for Australia and other countries?
 
-Yes. [Australia](#aliexpress-australia-promo-codes) has discounts up to AU$110 off AU$1,108+. Use the regional navigation or calculator for all 22 sections and their local thresholds.
+Yes. [Australia](#aliexpress-australia-promo-codes) has discounts up to AU$110 off AU$1,100+. Use the regional navigation or calculator for all 16 supported regional sections and their local thresholds.
 
 ### Are there AliExpress promo codes for existing customers in December 2026?
 
@@ -1129,7 +966,7 @@ Check the shipping country, currency, eligible subtotal, product restrictions, a
 
 ### Can I use AliExpress promo codes in my local currency?
 
-Global promo codes can apply in supported currencies and eligible markets. The displayed local amounts are supplied rounded figures; the exact checkout threshold or discount can vary. Changing currency alone does not change shipping eligibility.
+Global promo codes can apply in supported currencies and eligible markets. Local discounts are rounded down and minimum order amounts rounded up where necessary. Discounts below one currency unit retain their decimals. Exact checkout amounts may vary. Changing currency alone does not change shipping eligibility.
 
 ### Are AliExpress coupons, discount codes and vouchers the same thing?
 
@@ -1137,7 +974,7 @@ These terms often describe checkout discounts. Seller coupons, coins and other v
 
 ### Where can I find the latest AliExpress promo codes?
 
-Bookmark this page and check the list update date. For community reports, visit [r/AXCoupons](https://www.reddit.com/r/AXCoupons/) and the [AliExpress promo code megathread](https://www.reddit.com/r/AXCoupons/comments/1pdyyno/aliexpress_new_promo_codes_coupons_megathread/).
+Bookmark this page for updated coupon tables, new-user offers and the coupon calculator. See the [GitBook coupon documentation](https://aliexpress-promo-codes.gitbook.io/aliexpress-promo-codes-docs) for guidance, or visit [r/AXCoupons](https://www.reddit.com/r/AXCoupons/) and the [AliExpress promo code megathread](https://www.reddit.com/r/AXCoupons/comments/1pdyyno/aliexpress_new_promo_codes_coupons_megathread/).
 
 ### How are the coupons in this guide updated?
 
